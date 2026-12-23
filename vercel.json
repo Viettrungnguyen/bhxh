@@ -3,6 +3,6 @@
   "framework": null,
   "installCommand": "",
   "buildCommand": "",
-  "outputDirectory": ".",
+  "outputDirectory": "web",
   "cleanUrls": false
 }

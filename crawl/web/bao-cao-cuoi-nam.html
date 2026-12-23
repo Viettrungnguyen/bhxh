@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Báo cáo tháng 12/2026 – tháng 1/2027 · Nhóm BHXH SOS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#EA5626;--brand2:#D4430E;--ink:#C2410C;--soft:#FFF1EA;--bl:#F8C8B4;--navy:#172D58;--navy2:#233861;--bg:#F0F1F5;--sf:#fff;--sunk:#EEF0F4;--line:#E4E7EC;--fg:#1C1F26;--mu:#545B6A;--fa:#8A92A3;--ok:#1F7A4D;--oks:#E3F4EA;--warn:#8A5A00;--ws:#FFF4DC;--bad:#B3261E;--bs:#FDE7E4;--f:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--r:16px;--sh:0 1px 2px rgba(23,45,88,.05),0 10px 30px -14px rgba(23,45,88,.22)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--f)}
+h1,h2,h3,h4{line-height:1.2;text-wrap:balance;margin:0 0 .45em}
+a{color:var(--ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:10px max(16px,calc((100vw - 1160px)/2))}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg)}
+.logo b{background:linear-gradient(135deg,#FF7A4D,var(--brand2));color:#fff;border-radius:12px;width:44px;height:44px;display:grid;place-items:center;font-weight:800;font-size:15px}
+.logo span{font-weight:800;font-size:18px;line-height:1.1}.logo span i{font-style:normal;color:var(--brand)}
+.logo small{display:block;font-weight:500;font-size:12.5px;color:var(--mu)}
+.top .sp{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 15px;font-weight:600;font-size:14.5px;text-decoration:none;color:var(--fg);cursor:pointer}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.nv{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.sm{padding:6px 11px;font-size:13.5px}
+.wrap{max-width:1160px;margin:0 auto;padding:22px 16px 80px}
+.hero{background:var(--navy);color:#fff;border-radius:22px;padding:30px 32px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;top:-90px;width:330px;height:330px;border-radius:50%;background:rgba(255,255,255,.05)}
+.hero .kick{color:#FF8A5C;font-weight:700;letter-spacing:.08em;font-size:13px;text-transform:uppercase}
+.hero h1{color:#fff;font-size:clamp(1.7rem,4vw,2.6rem);margin:.3em 0 .35em}
+.hero h1 em{font-style:normal;color:#FF8A5C}
+.hero p{color:#D5DCEA;max-width:70ch;margin:0}
+.next{margin-top:18px;display:inline-flex;gap:12px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;position:relative;z-index:1}
+.next b{color:#FF8A5C;font-size:22px;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.chips a{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-size:13.5px;font-weight:600;text-decoration:none;color:var(--fg)}
+.chips a:hover{border-color:var(--brand);color:var(--ink)}
+section.blk{margin-top:30px}
+.blk>h2{font-size:1.45rem;display:flex;gap:10px;align-items:center}
+.blk>h2 .n{background:var(--brand);color:#fff;border-radius:9px;font-size:14px;padding:3px 9px}
+.lead{color:var(--mu);margin:-.2em 0 14px;max-width:80ch}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;box-shadow:var(--sh)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tl li{display:grid;grid-template-columns:118px 1fr auto;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.tl .d{font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;line-height:1.1}
+.tl .d small{display:block;font-weight:600;font-size:12px;color:var(--mu)}
+.tl .t{font-weight:600}.tl .t small{display:block;font-weight:400;color:var(--mu);font-size:13.5px}
+.tl li.past{opacity:.62}
+.tl li.soon{border-color:var(--bl);background:var(--soft)}
+.bdg{font-size:12px;font-weight:700;border-radius:99px;padding:3px 10px;white-space:nowrap;border:1px solid}
+.bdg.past{color:var(--mu);background:var(--sunk);border-color:var(--line)}
+.bdg.soon{color:var(--bad);background:var(--bs);border-color:#F3B8B1}
+.bdg.mid{color:var(--warn);background:var(--ws);border-color:#F0D58C}
+.bdg.far{color:var(--ok);background:var(--oks);border-color:#A8DDBF}
+.bdg.ev{color:var(--navy);background:#E7ECF6;border-color:#C8D3EA}
+@media(max-width:640px){.tl li{grid-template-columns:70px 1fr}.tl li .bdg{grid-column:2;justify-self:start}}
+/* self check */
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}
+.who label{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;font-size:14.5px}
+.who input{margin-top:4px;accent-color:var(--brand)}
+/* report cards */
+.rp{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);margin-top:14px;overflow:hidden}
+.rp.dim{opacity:.45}
+.rp>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:16px 20px}
+.rp>summary::-webkit-details-marker{display:none}
+.rp .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;background:var(--navy)}
+.rp .ico.o{background:var(--brand)}
+.rp h3{margin:0;font-size:1.08rem}.rp .meta{color:var(--mu);font-size:13.5px}
+.rp .body{padding:0 20px 20px;border-top:1px solid var(--line)}
+.kv{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:8px 16px;margin:16px 0;font-size:15px}
+.kv dt{color:var(--mu);font-weight:600}.kv dd{margin:0}
+@media(max-width:640px){.kv{grid-template-columns:1fr}.kv dt{margin-top:6px}}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0;display:grid;gap:8px}
+.steps li{counter-increment:s;position:relative;padding:8px 12px 8px 46px;background:var(--sunk);border-radius:10px}
+.steps li:before{content:counter(s);position:absolute;left:10px;top:8px;width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:10px}
+.box{border-radius:12px;padding:12px 14px;font-size:14.5px}
+.box h4{font-size:14px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.box ul{margin:0;padding-left:1.1em}.box li{margin:3px 0}
+.box.p{background:#F4F7FC;border:1px solid #DCE4F2}.box.p h4{color:var(--navy)}
+.box.e{background:var(--bs);border:1px solid #F3C4BE}.box.e h4{color:var(--bad)}
+.box.n{background:var(--ws);border:1px solid #F0D58C}.box.n h4{color:var(--warn)}
+.src{font-size:13px;color:var(--fa);margin-top:10px}
+.note{background:var(--ws);border:1px solid #F0D58C;border-radius:12px;padding:10px 14px;font-size:14.5px;margin-top:12px}
+.note.r{background:var(--bs);border-color:#F3C4BE}
+.note.g{background:var(--oks);border-color:#A8DDBF}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--sunk);font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* mock screens */
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:12px}
+.shot{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--sh)}
+.shot .cap{padding:10px 12px;font-size:14px}.shot .cap b{color:var(--ink)}
+.scr{background:#F7F8FA;border-bottom:1px solid var(--line);font-size:11.5px;line-height:1.35;position:relative;height:192px;overflow:hidden}
+.scr .bar{background:#E9ECF1;padding:5px 8px;display:flex;gap:5px;align-items:center}
+.scr .bar i{width:7px;height:7px;border-radius:50%;background:#C9CED7;display:inline-block}
+.scr .bar span{background:#fff;border-radius:5px;padding:1px 7px;color:#666;font-size:10px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scr .in{padding:9px 11px}
+.scr .hdr{background:#0B5E8E;color:#fff;font-weight:700;padding:5px 10px;font-size:11px}
+.fk{background:#fff;border:1px solid #D5DAE2;border-radius:5px;padding:4px 7px;margin:4px 0;color:#777}
+.fb{display:inline-block;background:#0B5E8E;color:#fff;border-radius:5px;padding:3px 9px;margin-top:4px;font-weight:600}
+.fb.g{background:#1F7A4D}.fb.w{background:#fff;color:#0B5E8E;border:1px solid #0B5E8E}
+.hit{outline:2.5px solid var(--brand);outline-offset:2px;border-radius:5px;box-shadow:0 0 0 6px rgba(234,86,38,.18)}
+.tabs3{display:flex;gap:4px;margin:4px 0}.tabs3 span{border:1px solid #D5DAE2;border-radius:5px;padding:2px 6px;background:#fff;font-size:10.5px;color:#666}
+.row6{border:1px solid #D5DAE2;border-radius:6px;background:#fff;padding:6px 8px;margin-top:5px}
+.row6 table{font-size:10px}.row6 th,.row6 td{padding:3px 4px}
+.tag{position:absolute;right:8px;bottom:8px;background:var(--brand);color:#fff;font-weight:800;border-radius:50%;width:24px;height:24px;display:grid;place-items:center;font-size:12px}
+/* generator */
+.gen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.gen{grid-template-columns:1fr}}
+.fld{display:block;margin:10px 0 4px;font-weight:600;font-size:14px}
+.fld small{font-weight:400;color:var(--mu)}
+.ip{width:100%;border:1px solid var(--line);border-radius:10px;padding:8px 11px;background:#fff}
+textarea.ip{min-height:92px;resize:vertical;font-size:14.5px;line-height:1.5}
+.opts{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.opts label{border:1px solid var(--line);border-radius:99px;padding:4px 11px;font-size:13.5px;cursor:pointer;background:#fff}
+.opts input{accent-color:var(--brand);margin-right:4px}
+.paper{background:#fff;border:1px solid var(--line);border-radius:6px;padding:28px 30px;font-family:"Times New Roman",Times,serif;font-size:14.5px;line-height:1.5;color:#000;position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}
+.paper .hd{display:grid;grid-template-columns:1fr 1.3fr;gap:10px;text-align:center;font-size:13.5px}
+.paper .hd b{display:block}
+.paper h4{text-align:center;margin:18px 0 2px;font-size:15px}
+.paper .sub{text-align:center;font-weight:700;margin-bottom:12px}
+.paper p{margin:6px 0;text-align:justify}
+.paper .sig{display:grid;grid-template-columns:1fr 1fr;margin-top:20px;font-size:13.5px}
+.paper .sig div:last-child{text-align:center}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chk{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.chk label{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-size:14.5px}
+.chk input{margin-top:5px;accent-color:var(--ok)}
+.chk input:checked+span{text-decoration:line-through;color:var(--fa)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:9px 16px;border-radius:10px;font-size:14px;z-index:50}
+.foot{margin-top:34px;text-align:center;color:var(--mu);font-size:14px}
+@media print{body *{visibility:hidden}#paper,#paper *{visibility:visible}#paper{position:absolute;left:0;top:0;border:0;max-height:none;overflow:visible;width:100%;padding:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+ol.steps{padding-left:1.3em;display:grid;gap:6px}.mut{color:#6b7280}#theo-tinh h4{margin:14px 0 6px}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html#home"><b>SOS</b><span>Nhóm BHXH <i>SOS</i><small>BHXH · Lao động · Thủ tục</small></span></a>
+  <span class="sp"></span>
+  <a class="btn sm" href="index.html#bao-cao">← Về trang chính</a>
+  <a class="btn pri sm" href="https://zalo.me/0915268096" target="_blank" rel="noopener">Zalo 0915.268.096</a>
+</header>
+<main class="wrap">
+<section class="hero">
+  <div class="kick">Cẩm nang HCNS · cập nhật 07/12/2026</div>
+  <h1>Báo cáo <em>tháng 12/2026</em> và <em>tháng 1/2027</em>: nộp gì, cho ai, hạn nào, nộp ra sao</h1>
+  <p>Tổng hợp các báo cáo cuối năm, đầu năm mà doanh nghiệp phải nộp, kèm căn cứ pháp lý, cách nộp từng bước, hồ sơ cần chuẩn bị và lỗi hay gặp. Có công cụ soạn nhanh báo cáo PCCC Mẫu PC04 xuất file Word, PDF.</p>
+  <div class="next" id="next"></div>
+</section>
+<nav class="chips" aria-label="Đi nhanh">
+  <a href="#lich">Lịch hạn nộp</a><a href="#ai-nop">Báo cáo nào áp dụng cho tôi</a><a href="#pccc">Báo cáo PCCC (PC04)</a><a href="#cac-bao-cao">Các báo cáo khác</a><a href="#soan-pc04">Soạn nhanh PC04</a><a href="#viec-thang">Việc định kỳ tháng</a><a href="#checklist">Checklist T12–T1</a><a href="bao-cao-atvsld.html" style="border-color:var(--brand);color:var(--ink)">★ Báo cáo ATVSLĐ chi tiết (HN, HCM, 34 tỉnh)</a><a href="#theo-tinh">Hướng dẫn &amp; công văn theo tỉnh</a><a href="#pctt">Quỹ PCTT 2026 &amp; liên kết</a><a href="#nguon">Nguồn văn bản</a>
+</nav>
+
+<section class="blk" id="lich">
+  <h2><span class="n">1</span>Lịch hạn nộp tháng 12/2026 – tháng 1/2027</h2>
+  <p class="lead">"Trước ngày X" nghĩa là ngày cuối cùng còn nộp được là ngày X − 1. Hạn rơi vào cuối tuần thì nộp trực tuyến được, nhưng nộp giấy nên gửi từ ngày làm việc trước đó. Số ngày còn lại tính theo ngày trên máy của bạn.</p>
+  <ul class="tl" id="tl"></ul>
+</section>
+
+<section class="blk" id="ai-nop">
+  <h2><span class="n">2</span>Báo cáo nào áp dụng cho doanh nghiệp của tôi?</h2>
+  <p class="lead">Tích các ý đúng với doanh nghiệp. Báo cáo không áp dụng sẽ mờ đi ở phần bên dưới. Không tích ý nào thì hiện tất cả.</p>
+  <div class="who" id="who">
+    <label><input type="checkbox" value="ld"><span>Có sử dụng người lao động theo hợp đồng lao động</span></label>
+    <label><input type="checkbox" value="pccc"><span>Cơ sở thuộc diện quản lý về PCCC (Phụ lục I hoặc II Nghị định 105/2025) hoặc đã được Công an cấp tài khoản cơ sở dữ liệu PCCC</span></label>
+    <label><input type="checkbox" value="bhtn"><span>Có người lao động tham gia bảo hiểm thất nghiệp</span></label>
+    <label><input type="checkbox" value="ctl"><span>Có giấy phép cho thuê lại lao động</span></label>
+    <label><input type="checkbox" value="bd50"><span>Cuối năm tăng hoặc giảm từ 50 người lao động trở lên</span></label>
+  </div>
+</section>
+
+<section class="blk" id="pccc">
+  <h2><span class="n">3</span>Báo cáo kết quả công tác PCCC, CNCH cuối năm 2026 – Mẫu PC04</h2>
+  <div class="note r"><b>Hạn: trước ngày 15/12/2026, tức chậm nhất Thứ Hai 14/12/2026.</b> Căn cứ khoản 2 Điều 14 Nghị định 105/2025/NĐ-CP: gửi báo cáo trước ngày 15/6 và trước ngày 15/12 hằng năm.</div>
+  <div class="card" style="margin-top:14px">
+    <dl class="kv">
+      <dt>Ai phải nộp</dt><dd>Người đứng đầu cơ sở thuộc diện quản lý về PCCC theo Phụ lục I Nghị định 105/2025/NĐ-CP. Cơ sở có nguy hiểm về cháy, nổ (Phụ lục II) tự kiểm tra 06 tháng/lần nên báo cáo cả 2 kỳ; cơ sở còn lại thuộc Phụ lục I kiểm tra 01 năm/lần. Nghĩa vụ báo cáo không phụ thuộc việc đã thành lập đội PCCC cơ sở hay chưa. Văn phòng nhỏ chưa rõ có thuộc diện hay không thì hỏi Công an xã, phường bằng văn bản trước khi bỏ qua.</dd>
+      <dt>Mẫu</dt><dd>Mẫu số PC04 – Phụ lục VIII Nghị định 105/2025/NĐ-CP. <a href="tai-lieu/mau-so-pc04.docx">Tải Mẫu PC04 (Word)</a> · <a href="tai-lieu/Bo_ho_so_huong_dan_PCCC_CNCH.docx">Bộ hồ sơ hướng dẫn PCCC, CNCH (Word)</a> · <a href="#soan-pc04">Soạn nhanh trên trang</a></dd>
+      <dt>Gửi tới (chọn 1)</dt><dd>① Ủy ban nhân dân cấp xã trực tiếp quản lý cơ sở; ② cơ quan Công an trực tiếp quản lý cơ sở; ③ cơ quan chuyên môn về xây dựng trực tiếp quản lý cơ sở; <b>hoặc</b> ④ cập nhật lên Hệ thống cơ sở dữ liệu về PCCC, CNCH và truyền tin báo cháy. Ghi đúng cơ quan đang trực tiếp quản lý cơ sở ở mục "Kính gửi", không mặc định ghi Công an phường cho mọi cơ sở.</dd>
+      <dt>Kỳ số liệu</dt><dd>Kết quả thực hiện công tác PCCC, CNCH trong kỳ báo cáo (với cơ sở báo cáo 6 tháng: 6 tháng cuối năm 2026; với cơ sở báo cáo năm: năm 2026).</dd>
+      <dt>Rủi ro</dt><dd>Chậm gửi hoặc không gửi báo cáo có thể bị xử phạt theo Điều 10 Nghị định 106/2025/NĐ-CP.</dd>
+    </dl>
+  </div>
+
+  <h3 style="margin-top:22px">Cách nộp trực tuyến trên hệ thống cơ sở dữ liệu PCCC (8 bước)</h3>
+  <p class="lead">Đường dẫn: <a href="https://thuthapdulieu.csdlcbcs.vn/auth/login" target="_blank" rel="noopener">https://thuthapdulieu.csdlcbcs.vn/auth/login</a>. Tài khoản (mã thông tin cơ sở và mật khẩu) do cán bộ Công an quản lý địa bàn cung cấp. Hình dưới là <b>hình minh họa mô phỏng</b> để dễ hình dung, giao diện thật có thể khác về màu sắc và vị trí nút.</p>
+  <div class="shots">
+    <figure class="shot" style="margin:0"><div class="scr"><div class="bar"><i></i><i></i><i></i><span>thuthapdulieu.csdlcbcs.vn/auth/login</span></div><div class="hdr">HỆ THỐNG THU THẬP THÔNG TIN CƠ SỞ – PCCC &amp; CNCH</div><div class="in"><div class="fk">Mã thông tin cơ sở</div><div class="fk">Mật khẩu</div><span class="fb">Đăng nhập</span></div><span class="tag">1</span></div><figcaption class="cap"><b>Bước 1.</b> Mở trang khai báo phiếu thu thập thông tin cơ sở.</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="scr"><div class="bar"><i></i><i></i><i></i><span>thuthapdulieu.csdlcbcs.vn/auth/login</span></div><div class="hdr">HỆ THỐNG THU THẬP THÔNG TIN CƠ SỞ – PCCC &amp; CNCH</div><div class="in"><div class="fk hit">Mã thông tin cơ sở: ••••••</div><div class="fk hit">Mật khẩu: ••••••••</div><span class="fb">Đăng nhập</span></div><span class="tag">2</span></div><figcaption class="cap"><b>Bước 2.</b> Đăng nhập bằng mã thông tin cơ sở và mật khẩu cán bộ quản lý địa bàn cấp. Quên mật khẩu thì liên hệ cán bộ đó.</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="scr"><div class="bar"><i></i><i></i><i></i><span>thuthapdulieu.csdlcbcs.vn</span></div><div class="hdr">Trang chủ · Phiếu thông tin cơ sở</div><div class="in"><span class="fb w hit">Chỉnh sửa thông tin</span><div class="tabs3"><span>1. Thông tin chung</span><span>2. Đặc điểm</span><span class="hit">3. Công tác PCCC, CNCH</span></div></div><span class="tag">3</span></div><figcaption class="cap"><b>Bước 3.</b> Bấm <b>"Chỉnh sửa thông tin"</b>, chọn trường thông tin thứ 3 <b>"Công tác PCCC, CNCH"</b>.</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="scr"><div class="bar"><i></i><i></i><i></i><span>thuthapdulieu.csdlcbcs.vn</span></div><div class="hdr">3. Công tác PCCC, CNCH</div><div class="in"><div class="fk">4. ……</div><div class="fk">5. ……</div><div class="fk hit" style="color:#0B5E8E;font-weight:700">6. Báo cáo kết quả thực hiện công tác PCCC và CNCH của cơ sở</div></div><span class="tag">4</span></div><figcaption class="cap"><b>Bước 4.</b> Kéo xuống phần thứ 6 <b>"Báo cáo kết quả thực hiện công tác PCCC và CNCH của cơ sở"</b>.</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="scr"><div class="bar"><i></i><i></i><i></i><span>thuthapdulieu.csdlcbcs.vn</span></div><div class="hdr">6. Báo cáo kết quả thực hiện công tác PCCC và CNCH</div><div class="in"><div class="row6"><table><tr><th>STT</th><th>Ngày báo cáo</th><th>Tệp đính kèm</th></tr><tr><td>1</td><td>10/06/2026</td><td>bc-pccc-6t.pdf</td></tr></table></div><span class="fb hit">+ Thêm dòng mới</span></div><span class="tag">5</span></div><figcaption class="cap"><b>Bước 5.</b> Bấm <b>"Thêm dòng mới"</b> để thêm kỳ báo cáo cuối năm.</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="scr"><div class="bar"><i></i><i></i><i></i><span>thuthapdulieu.csdlcbcs.vn</span></div><div class="hdr">Thêm báo cáo</div><div class="in"><div class="fk hit">Ngày báo cáo: 11/12/2026</div><span class="fb w hit">Tải lên</span> <span style="color:#777">BC-PCCC-2026.pdf</span><div style="color:#B3261E;margin-top:6px;font-weight:600">Chỉ nhận tệp PDF</div></div><span class="tag">6</span></div><figcaption class="cap"><b>Bước 6.</b> Chọn ngày báo cáo, bấm <b>"Tải lên"</b> và chọn file báo cáo. <b>File phải là PDF</b> (bản đã ký, đóng dấu rồi scan, hoặc PDF có chữ ký số).</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="scr"><div class="bar"><i></i><i></i><i></i><span>thuthapdulieu.csdlcbcs.vn</span></div><div class="hdr">6. Báo cáo kết quả thực hiện công tác PCCC và CNCH</div><div class="in"><div class="row6"><table><tr><th>STT</th><th>Ngày báo cáo</th><th>Tệp</th></tr><tr><td>1</td><td>10/06/2026</td><td>bc-pccc-6t.pdf</td></tr><tr><td>2</td><td>11/12/2026</td><td>BC-PCCC-2026.pdf</td></tr></table></div><span class="fb g hit">Lưu</span></div><span class="tag">7</span></div><figcaption class="cap"><b>Bước 7.</b> Tải lên thành công thì bấm <b>"Lưu"</b> để lưu thông tin vừa cập nhật.</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="scr"><div class="bar"><i></i><i></i><i></i><span>thuthapdulieu.csdlcbcs.vn</span></div><div class="hdr">Trang chủ · Phiếu thông tin cơ sở</div><div class="in"><div class="fk">Trạng thái phiếu: Đã cập nhật – chưa gửi</div><span class="fb hit" style="background:#EA5626">Gửi phiếu</span><div style="margin-top:8px;color:#1F7A4D;font-weight:600">✓ Chụp màn hình xác nhận để lưu hồ sơ</div></div><span class="tag">8</span></div><figcaption class="cap"><b>Bước 8.</b> Quay lại trang chủ, bấm <b>"Gửi phiếu"</b> để hoàn tất. Chỉ "Lưu" mà chưa "Gửi phiếu" thì cơ quan chưa nhận được.</figcaption></figure>
+  </div>
+  <div class="cols">
+    <div class="box p"><h4>Nộp giấy hoặc gửi cơ quan</h4><ul><li>In PC04, người đứng đầu ký, đóng dấu.</li><li>Gửi trực tiếp, bưu chính hoặc theo kênh cơ quan nhận hướng dẫn (UBND xã, Công an, cơ quan xây dựng).</li><li>Giữ biên nhận, phiếu gửi bưu điện hoặc email xác nhận.</li></ul></div>
+    <div class="box n"><h4>Chuẩn bị trước khi nộp</h4><ul><li>Biên bản tự kiểm tra PC02 trong kỳ và kết quả khắc phục.</li><li>Sổ theo dõi phương tiện PCCC (hạn nạp bình, kiểm định).</li><li>Hồ sơ huấn luyện, diễn tập, quyết định đội PCCC cơ sở.</li><li>Hợp đồng, giấy chứng nhận bảo hiểm cháy, nổ bắt buộc (nếu thuộc diện).</li><li>Văn bản kiến nghị của cơ quan kiểm tra (nếu có).</li></ul></div>
+    <div class="box e"><h4>Lỗi hay gặp</h4><ul><li>Chỉ bấm "Lưu" mà quên "Gửi phiếu".</li><li>Tải file Word thay vì PDF.</li><li>Ghi sai cơ quan ở mục "Kính gửi".</li><li>Ghi "đã mua bảo hiểm" khi hợp đồng đã hết hiệu lực.</li><li>Sao chép báo cáo kỳ trước, số liệu lệch PC02, sổ phương tiện.</li><li>Dùng mẫu PC01 cũ: PC01 đã được thay theo Nghị định 347/2026/NĐ-CP.</li></ul></div>
+  </div>
+
+  <h3 style="margin-top:22px">Cách ghi từng mục của Mẫu PC04</h3>
+  <div class="tw"><table>
+    <thead><tr><th style="width:24%">Mục trên mẫu</th><th>Ghi gì</th><th style="width:34%">Ví dụ</th></tr></thead>
+    <tbody>
+    <tr><td><b>(1) Tên cơ sở, số, địa danh, ngày</b></td><td>Tên đầy đủ của cơ sở lập báo cáo; số, ký hiệu theo quy định văn thư của cơ sở; nơi và ngày lập.</td><td>CÔNG TY TNHH ABC · Số: 15/BC-ABC · TP. Hồ Chí Minh, ngày 10 tháng 12 năm 2026</td></tr>
+    <tr><td><b>(2) Kính gửi</b></td><td>Cơ quan quản lý nhà nước về PCCC đang trực tiếp quản lý cơ sở: UBND cấp xã, cơ quan Công an hoặc cơ quan chuyên môn về xây dựng.</td><td>Kính gửi: Công an phường XYZ</td></tr>
+    <tr><td><b>(3) Mục 1 – Kết quả thực hiện</b></td><td>Đánh giá đủ 5 nội dung: ① trách nhiệm người đứng đầu theo khoản 3 Điều 8 Luật PCCC và CNCH; ② nội dung, kết quả tự kiểm tra định kỳ; ③ bảo quản, bảo dưỡng phương tiện; ④ bảo hiểm cháy, nổ bắt buộc; ⑤ sơ hở, thiếu sót phát hiện và cam kết thời hạn khắc phục.</td><td>Ghi số lần tự kiểm tra, thời gian, khu vực đã kiểm tra; số bình chữa cháy đã nạp lại; tình trạng hợp đồng bảo hiểm; tồn tại và hạn khắc phục cụ thể.</td></tr>
+    <tr><td><b>Mục 2 – Thực hiện yêu cầu, kiến nghị (nếu có)</b></td><td>Kiến nghị cơ quan có thẩm quyền đã đưa ra, biện pháp đã làm, kết quả đến thời điểm báo cáo, việc chưa xong và thời hạn hoàn thành.</td><td>Không có kiến nghị thì ghi rõ trong kỳ không phát sinh yêu cầu, kiến nghị.</td></tr>
+    <tr><td><b>(4) Mục 3 – Đề xuất (nếu có)</b></td><td>Khó khăn, vướng mắc và đề nghị cơ quan quản lý hướng dẫn, hỗ trợ.</td><td>Không có đề xuất thì ghi "Không có".</td></tr>
+    </tbody></table></div>
+  <p class="src">Nội dung các mục theo phần ghi chú của Mẫu PC04 Nghị định 105/2025/NĐ-CP. Dùng công cụ <a href="#soan-pc04">Soạn nhanh PC04</a> bên dưới để có sẵn câu chữ theo từng tình huống.</p>
+</section>
+
+<section class="blk" id="cac-bao-cao">
+  <h2><span class="n">4</span>Các báo cáo khác tháng 12 – tháng 1</h2>
+  <p class="lead">Bấm vào từng báo cáo để xem đối tượng, căn cứ, nơi nhận, cách nộp, hồ sơ cần chuẩn bị và lỗi hay gặp.</p>
+  <div id="reps"></div>
+</section>
+
+<section class="blk" id="soan-pc04">
+  <h2><span class="n">5</span>Soạn nhanh báo cáo PCCC – Mẫu PC04</h2>
+  <p class="lead">Điền thông tin, chọn tình huống đúng với cơ sở; câu chữ gợi ý tự điền vào ô và bạn sửa lại theo thực tế. Bản xem trước bên phải cập nhật ngay. Không ghi nội dung chưa làm thật.</p>
+  <div class="gen">
+    <div class="card" id="genf">
+      <label class="fld" for="g_ten">Tên cơ sở (1)</label><input class="ip" id="g_ten" placeholder="CÔNG TY TNHH ABC">
+      <label class="fld" for="g_cq">Cơ quan chủ quản (nếu có)</label><input class="ip" id="g_cq" placeholder="Để trống nếu không có">
+      <div class="grid2" style="gap:10px">
+        <div><label class="fld" for="g_so">Số báo cáo</label><input class="ip" id="g_so" placeholder="15/BC-ABC"></div>
+        <div><label class="fld" for="g_dd">Địa danh</label><input class="ip" id="g_dd" placeholder="TP. Hồ Chí Minh"></div>
+      </div>
+      <label class="fld" for="g_ng">Ngày lập</label><input class="ip" type="date" id="g_ng">
+      <label class="fld" for="g_kg">Kính gửi (2) <small>– cơ quan trực tiếp quản lý cơ sở</small></label><input class="ip" id="g_kg" placeholder="Công an phường …">
+      <label class="fld">① Trách nhiệm người đứng đầu</label>
+      <textarea class="ip" id="t1"></textarea>
+      <label class="fld" for="g_lan">② Tự kiểm tra định kỳ <small>– số lần trong kỳ</small></label>
+      <input class="ip" type="number" min="0" id="g_lan" value="2" style="max-width:120px">
+      <textarea class="ip" id="t2" style="margin-top:6px"></textarea>
+      <label class="fld">③ Bảo quản, bảo dưỡng phương tiện</label>
+      <textarea class="ip" id="t3"></textarea>
+      <label class="fld">④ Bảo hiểm cháy, nổ bắt buộc</label>
+      <div class="opts" data-k="bh"><label><input type="radio" name="bh" value="co" checked>Thuộc diện, đã mua, còn hiệu lực</label><label><input type="radio" name="bh" value="ko">Không thuộc diện phải mua</label></div>
+      <textarea class="ip" id="t4"></textarea>
+      <label class="fld">⑤ Sơ hở, thiếu sót và thời hạn khắc phục</label>
+      <div class="opts" data-k="ts"><label><input type="radio" name="ts" value="co" checked>Có phát hiện</label><label><input type="radio" name="ts" value="ko">Không phát hiện</label></div>
+      <textarea class="ip" id="t5"></textarea>
+      <label class="fld">Mục 2 – Yêu cầu, kiến nghị của cơ quan có thẩm quyền</label>
+      <div class="opts" data-k="kn"><label><input type="radio" name="kn" value="ko" checked>Không có kiến nghị</label><label><input type="radio" name="kn" value="xong">Đã khắc phục đầy đủ</label><label><input type="radio" name="kn" value="dang">Chưa khắc phục hết</label></div>
+      <textarea class="ip" id="t6"></textarea>
+      <label class="fld">Mục 3 – Đề xuất với cơ quan quản lý</label>
+      <div class="opts" data-k="dx"><label><input type="radio" name="dx" value="ko" checked>Không có</label><label><input type="radio" name="dx" value="co">Có đề xuất</label></div>
+      <textarea class="ip" id="t7"></textarea>
+      <label class="fld" for="g_ky">Người đại diện ký</label><input class="ip" id="g_ky" placeholder="Họ tên, chức vụ">
+      <div class="acts">
+        <button class="btn pri" type="button" id="bWord">⬇ Tải file Word</button>
+        <button class="btn nv" type="button" id="bPdf">In / Lưu PDF để nộp</button>
+        <button class="btn" type="button" id="bCopy">Sao chép nội dung</button>
+        <button class="btn" type="button" id="bReset">Làm lại</button>
+      </div>
+      <p class="src">Lưu PDF: bấm "In / Lưu PDF", chọn máy in "Lưu dưới dạng PDF". Hệ thống PCCC yêu cầu bản PDF; nên in ký, đóng dấu rồi scan, hoặc ký số file PDF. Dữ liệu chỉ lưu trên trình duyệt của bạn.</p>
+    </div>
+    <div class="paper" id="paper"></div>
+  </div>
+</section>
+
+<section class="blk" id="viec-thang">
+  <h2><span class="n">6</span>Việc định kỳ và thay đổi cần làm ngay đầu năm 2027</h2>
+  <div class="grid2">
+    <div class="card"><h3>Lương tối thiểu vùng từ 01/01/2027</h3><p style="margin:0 0 8px;color:var(--mu);font-size:14.5px">Nghị định 399/2026/NĐ-CP, thay Nghị định 293/2025/NĐ-CP.</p>
+      <div class="tw"><table><thead><tr><th>Vùng</th><th>Năm 2026</th><th>Từ 01/01/2027</th><th>Theo giờ 2027</th></tr></thead><tbody>
+      <tr><td>Vùng I</td><td class="num">5.310.000</td><td class="num"><b>5.700.000</b></td><td class="num">27.400</td></tr>
+      <tr><td>Vùng II</td><td class="num">4.730.000</td><td class="num"><b>5.080.000</b></td><td class="num">24.400</td></tr>
+      <tr><td>Vùng III</td><td class="num">4.140.000</td><td class="num"><b>4.450.000</b></td><td class="num">21.400</td></tr>
+      <tr><td>Vùng IV</td><td class="num">3.700.000</td><td class="num"><b>4.040.000</b></td><td class="num">19.400</td></tr></tbody></table></div>
+      <ul style="font-size:14.5px;margin:10px 0 0;padding-left:1.1em"><li>Rà soát lương hợp đồng, lương đóng BHXH từ tháng 01/2027 không thấp hơn mức mới.</li><li>Cập nhật thang bảng lương, ký phụ lục hợp đồng nếu đổi lương.</li><li>Báo điều chỉnh mức đóng BHXH với cơ quan BHXH.</li></ul>
+    </div>
+    <div class="card"><h3>Lịch nghỉ Tết 2027 – thông báo cho người lao động</h3>
+      <ul style="font-size:14.5px;margin:0;padding-left:1.1em"><li>Tết Dương lịch: nghỉ Thứ Sáu 01/01/2027.</li><li>Tết Nguyên đán Đinh Mùi: mùng 1 là Thứ Bảy 06/02/2027. Người lao động doanh nghiệp được nghỉ 5 ngày Tết; doanh nghiệp chọn 1 trong 3 phương án theo Thông báo 11483/TB-BNV ngày 09/10/2026 của Bộ Nội vụ.</li><li>Thông báo phương án cho người lao động <b>trước ít nhất 30 ngày</b>: nếu nghỉ từ 04/02/2027 thì thông báo chậm nhất khoảng 05/01/2027.</li><li>Ngày nghỉ Tết trùng ngày nghỉ hằng tuần thì nghỉ bù vào ngày làm việc kế tiếp.</li></ul>
+    </div>
+    <div class="card"><h3>Hằng tháng</h3>
+      <div class="tw"><table><thead><tr><th>Việc</th><th>Hạn</th></tr></thead><tbody>
+      <tr><td>Đóng BHXH, BHYT, BHTN và kinh phí công đoàn tháng 11/2026</td><td>Chậm nhất 31/12/2026</td></tr>
+      <tr><td>Đóng BHXH, BHYT, BHTN và kinh phí công đoàn tháng 12/2026</td><td>Chậm nhất ngày cuối tháng 01/2027 (31/01 là Chủ nhật)</td></tr>
+      <tr><td>Báo tăng, giảm lao động; điều chỉnh mức đóng theo lương mới</td><td>Khi phát sinh; trước kỳ đóng tháng 01/2027</td></tr>
+      <tr><td>Khai thuế TNCN tháng/quý</td><td>Theo lịch kế toán và thông báo cơ quan thuế</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="card"><h3>Việc đầu năm nên lên kế hoạch</h3>
+      <ul style="font-size:14.5px;margin:0;padding-left:1.1em"><li>Kế hoạch an toàn, vệ sinh lao động năm 2027; lịch huấn luyện ATVSLĐ, khám sức khỏe định kỳ, quan trắc môi trường lao động.</li><li>Kế hoạch tự kiểm tra PCCC, huấn luyện, diễn tập; cập nhật phương án chữa cháy PC06.</li><li>Hội nghị người lao động, đối thoại tại nơi làm việc (ít nhất 1 lần/năm).</li><li>Rà soát hợp đồng lao động sắp hết hạn, nội quy, thang bảng lương.</li><li>Thu giấy ủy quyền quyết toán thuế TNCN năm 2026, rà soát người phụ thuộc.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="checklist">
+  <h2><span class="n">7</span>Checklist tháng 12 – tháng 1</h2>
+  <p class="lead">Tích khi làm xong. Trạng thái lưu trên trình duyệt này.</p>
+  <ul class="chk" id="chk"></ul>
+  <div class="acts"><button class="btn sm" type="button" id="chkReset">Bỏ tích tất cả</button></div>
+</section>
+
+<section class="blk" id="pctt">
+  <h2><span class="n">★</span>Quỹ phòng, chống thiên tai 2026 và báo cáo sử dụng lao động: tài liệu và liên kết</h2>
+
+  <div class="card" style="margin-bottom:14px">
+    <h3 style="margin-top:0">A. Quỹ phòng, chống thiên tai năm 2026</h3>
+    <p><b>Căn cứ:</b> Nghị định 78/2021/NĐ-CP (Điều 12, Điều 15), được sửa đổi bởi Nghị định 63/2025/NĐ-CP và Nghị định 53/2026/NĐ-CP (có hiệu lực từ 05/02/2026). Nghị định 53/2026 đã thu hẹp đối tượng đóng của cán bộ, công chức khối cơ quan, tổ chức, hội được ngân sách hỗ trợ.</p>
+    <div class="tw"><table>
+      <thead><tr><th>Nội dung</th><th>Quy định</th></tr></thead>
+      <tbody>
+        <tr><td>Doanh nghiệp đóng</td><td>0,02% tổng giá trị tài sản theo báo cáo tài chính lập ngày 31/12 hằng năm đã báo cáo cơ quan thuế; mức tối thiểu 500.000 đồng, tối đa 100 triệu đồng.</td></tr>
+        <tr><td>Hạn nộp</td><td>Nộp tối thiểu 50% số phải nộp trước 31/7, phần còn lại trước 30/11 hằng năm. Năm 2026 hai mốc này đã qua; nếu chưa nộp hoặc nộp thiếu, liên hệ ngay đơn vị thu quỹ để nộp bổ sung. Mốc năm 2027: 31/7/2027 và 30/11/2027. Chủ tịch UBND tỉnh có thể điều chỉnh hạn trong trường hợp thiên tai, dịch bệnh kéo dài.</td></tr>
+        <tr><td>Người lao động</td><td>Doanh nghiệp thu tiền của người lao động theo mức do tỉnh công bố, tính theo vùng. Ví dụ TP.HCM năm 2026: 100.000 đồng/người/năm (vùng I), 90.000 đồng/người/năm (vùng II). Các tỉnh khác xem văn bản của tỉnh mình.</td></tr>
+        <tr><td>Nơi nộp</td><td>Quỹ cấp tỉnh hoặc cấp xã theo kế hoạch thu của từng địa phương. Số tài khoản và đơn vị nhận ghi trong công văn của địa phương, nên đối chiếu công văn trước khi chuyển tiền.</td></tr>
+        <tr><td>Chi phí được trừ</td><td>Khoản đóng góp, tài trợ tự nguyện cho Quỹ cấp tỉnh được tính vào chi phí được trừ khi xác định thu nhập chịu thuế TNDN (theo khoản 2, khoản 3 Điều 6 Nghị định 03/2022/NĐ-CP). Khoản tiền phạt do không đóng quỹ không được trừ.</td></tr>
+      </tbody>
+    </table></div>
+    <h4>Các bước làm</h4>
+    <ol class="steps">
+      <li><b>Lấy số liệu tài sản:</b> mở báo cáo tài chính lập ngày 31/12 của năm trước đã nộp cơ quan thuế, lấy "Tổng cộng tài sản".</li>
+      <li><b>Tính số phải nộp:</b> tổng tài sản × 0,02%. Nhỏ hơn 500.000 đồng thì nộp 500.000 đồng; lớn hơn 100 triệu đồng thì nộp 100 triệu đồng.</li>
+      <li><b>Tìm công văn của địa phương:</b> dùng các liên kết bên dưới để tra công văn của tỉnh, hoặc phường, xã nơi đặt trụ sở. Lấy đúng đơn vị nhận, số tài khoản, kho bạc, hạn nộp.</li>
+      <li><b>Chuyển khoản:</b> nội dung ghi rõ tên doanh nghiệp, mã số thuế, "Nộp quỹ phòng chống thiên tai năm 2026". Chia hai đợt nếu muốn theo mốc 31/7 và 30/11.</li>
+      <li><b>Lưu chứng từ:</b> giữ ủy nhiệm chi, công văn và bảng tính để trả lời khi cơ quan thu quỹ đối chiếu.</li>
+    </ol>
+    <h4>Liên kết tham khảo (trang bên ngoài, mở ra tab mới)</h4>
+    <ul>
+      <li><a href="https://caothang2e.github.io/hotrobaocaothue-website/quy-phong-chong-thien-tai-2026.html" target="_blank" rel="noopener noreferrer">Trang tra công văn quỹ PCTT 2026 theo phường, xã (Hỗ Trợ Báo Cáo Thuế)</a>: chọn địa phương để xem số hiệu công văn, đơn vị nhận, số tài khoản và mở file công văn.</li>
+      <li><a href="https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/tong-hop-cong-van-nop-quy-phong-chong-thien-tai-ha-noi-2026-cac-phuong-xa-chi-tiet-nhu-the-nao-303111.html" target="_blank" rel="noopener noreferrer">Bảng tổng hợp công văn nộp quỹ PCTT Hà Nội 2026 các phường, xã (Thư Viện Pháp Luật)</a></li>
+      <li><a href="https://thuvienphapluat.vn/ma-so-thue/phap-luat-thue/huong-dan-nop-quy-phong-chong-thien-tai-nam-2026-983350-228682.html" target="_blank" rel="noopener noreferrer">Hướng dẫn nộp quỹ PCTT năm 2026: đối tượng, hạn, mức đóng, nơi nộp</a></li>
+      <li><a href="https://luatvietnam.vn/tin-van-ban-moi/tu-05-02-2026-to-chuc-chinh-tri-xa-hoi-cac-hoi-duoc-nsnn-ho-tro-khong-phai-dong-quy-phong-chong-thien-tai-186-107115-article.html" target="_blank" rel="noopener noreferrer">Điểm mới của Nghị định 53/2026/NĐ-CP về đối tượng đóng quỹ (LuatVietnam)</a></li>
+      <li><a href="https://luatvietnam.vn/tai-nguyen/nghi-dinh-78-2021-nd-cp-ve-thanh-lap-va-quan-ly-quy-phong-chong-thien-tai-206645-d1.html" target="_blank" rel="noopener noreferrer">Toàn văn Nghị định 78/2021/NĐ-CP (LuatVietnam)</a></li>
+    </ul>
+    <p class="mut">Công văn từng phường, xã do UBND địa phương ban hành và có thể đổi. Trước khi chuyển tiền, hãy đối chiếu số tài khoản với công văn gốc hoặc gọi đơn vị thu quỹ.</p>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">B. Báo cáo tình hình sử dụng lao động cuối năm 2026 (Mẫu 01/PLI): biểu mẫu và liên kết</h3>
+    <p>Hạn nộp 05/12/2026 đã qua. TP.HCM không tiếp nhận sau hạn theo Công văn 28771/SNV-VLATLĐ. Doanh nghiệp chưa nộp nên liên hệ Sở Nội vụ nơi đặt trụ sở để hỏi cách xử lý. Chi tiết từng bước nằm ở thẻ "Báo cáo tình hình sử dụng lao động" phía trên.</p>
+    <ul>
+      <li><a href="https://cdn.thuvienphapluat.vn/phap-luat/2022-2/BDHQ/061126/mau-so-01-pli-bao-cao-tinh-hinh-su-dung-lao-dong-cuoi-nam-2026.doc" target="_blank" rel="noopener noreferrer">Tải Mẫu 01/PLI bản Word</a></li>
+      <li><a href="https://cdn.thuvienphapluat.vn/phap-luat/2022-2/BDHQ/061126/mau-so-01-pli-bao-cao-tinh-hinh-su-dung-lao-dong-cuoi-nam-2026.xlsx" target="_blank" rel="noopener noreferrer">Tải Mẫu 01/PLI bản Excel</a></li>
+      <li><a href="https://caothang2e.github.io/hotrobaocaothue-website/bao-cao-su-dung-lao-dong-cuoi-nam-2026.html" target="_blank" rel="noopener noreferrer">Trang hướng dẫn báo cáo sử dụng lao động cuối năm 2026 (Hỗ Trợ Báo Cáo Thuế)</a></li>
+      <li><a href="tai-lieu/Cong_van_19819_SNV_TTDVVL_TPHCM.pdf">Công văn 19819/SNV-TTDVVL của TP.HCM (thông báo biến động lao động)</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="blk" id="theo-tinh">
+  <h2><span class="n">★</span>Hướng dẫn từng bước và tra cứu công văn theo tỉnh, thành</h2>
+
+  <div class="card" style="margin-bottom:14px">
+    <h3 style="margin-top:0">A. Thông báo biến động lao động (Nghị định 374/2025/NĐ-CP, Điều 32)</h3>
+    <p><b>Hai nghĩa vụ khác nhau, đừng nhầm:</b></p>
+    <ul>
+      <li><b>Khoản 6:</b> khi có biến động lao động làm việc tại đơn vị, thông báo với tổ chức dịch vụ việc làm công nơi đặt trụ sở.</li>
+      <li><b>Khoản 10:</b> khi tăng hoặc giảm <b>từ 50 lao động trở lên</b>, thông báo theo <b>Mẫu số 33</b> để được tư vấn, hỗ trợ.</li>
+    </ul>
+    <p><b>Ai nộp:</b> doanh nghiệp, cơ quan, tổ chức thuộc đối tượng bắt buộc tham gia bảo hiểm thất nghiệp (Điều 31 Luật Việc làm 2025). <b>Nộp cho:</b> Trung tâm Dịch vụ việc làm (tổ chức dịch vụ việc làm công) nơi đặt trụ sở. Văn bản không ghi một ngày cụ thể: nộp <i>khi có biến động</i>.</p>
+    <h4>Các bước làm (chung cho mọi tỉnh)</h4>
+    <ol class="steps">
+      <li>Chốt số lao động đầu kỳ, cuối kỳ và đối chiếu danh sách tăng, giảm, tạm hoãn hợp đồng với bảng lương và hồ sơ báo tăng, giảm BHXH.</li>
+      <li>Tải <a href="https://expertis.vn/wp-content/uploads/2026/08/PL-374_2025_ND-CP.pdf" target="_blank" rel="noopener">phụ lục biểu mẫu Nghị định 374/2025</a> và lập <b>Mẫu số 33</b>: Mục I số lao động đầu kỳ, cuối kỳ (tổng số, nữ, trình độ, loại hợp đồng, số người tham gia BHTN); Mục III danh sách lao động tăng; Mục IV tạm hoãn hợp đồng; các mục còn lại theo mẫu.</li>
+      <li>Giám đốc ký, đóng dấu, ghi rõ họ tên. Quét bản có dấu đỏ thành file PDF; để file Excel danh sách để cơ quan tổng hợp.</li>
+      <li>Nộp theo kênh của <b>Trung tâm Dịch vụ việc làm tỉnh, thành của bạn</b> (xem bảng tra dưới đây). Chụp màn hình hoặc lưu email xác nhận.</li>
+      <li>Lưu hồ sơ cùng bộ hồ sơ báo cáo lao động của năm.</li>
+    </ol>
+    <h4>Cách nộp tại TP. Hồ Chí Minh (theo Công văn 19819/SNV-TTDVVL ngày 29/9/2026)</h4>
+    <ol class="steps">
+      <li>Mở biểu mẫu trực tuyến của Trung tâm Dịch vụ việc làm TP.HCM: <a href="https://byvn.net/9Oq8" target="_blank" rel="noopener">byvn.net/9Oq8</a> (đường dẫn trong công văn; cũng có mã QR trong công văn).</li>
+      <li>Trang 1 của biểu mẫu: điền <b>email, tên doanh nghiệp, mã số thuế, địa chỉ công ty, số điện thoại</b> (đều bắt buộc), bấm <b>Tiếp</b>.</li>
+      <li>Trang 2: tải lên <b>bản chụp Mẫu 33 có ký tên, đóng dấu đỏ (PDF)</b> và <b>bản mềm Excel (.xls, .xlsx)</b> như công văn yêu cầu, rồi gửi. <i>(Trang 2 tôi chưa mở được vì phải điền trang 1 và gửi mới thấy; nội dung lấy từ công văn.)</i></li>
+      <li>Cần hỗ trợ: Trung tâm DVVL TP.HCM, 153 Xô Viết Nghệ Tĩnh, phường Gia Định, ĐT 028.35147483; trụ sở 2: 369 Đại lộ Bình Dương, phường Thuận Giao, ĐT 027.43811379; trụ sở 3: 764 Cách Mạng Tháng Tám, phường Bà Rịa, ĐT 025.43738760.</li>
+    </ol>
+    <figure class="shot" style="margin:12px 0 0;max-width:460px"><img src="hinh/hcm-form-bien-dong.jpg" alt="Biểu mẫu trực tuyến thông báo biến động lao động của Trung tâm Dịch vụ việc làm TP.HCM" style="width:100%;border:1px solid var(--line);border-radius:10px" loading="lazy"><figcaption class="cap"><b>Ảnh chụp thật</b> biểu mẫu trực tuyến TP.HCM (ngày 07/12/2026; đã che email tài khoản cá nhân).</figcaption></figure>
+    <p style="font-size:14px">Tài liệu gốc: <a href="tai-lieu/Cong_van_19819_SNV_TTDVVL_TPHCM.pdf" target="_blank" rel="noopener">Công văn 19819/SNV-TTDVVL kèm Mẫu 33 (PDF)</a>. Công văn cũng giao <b>UBND các xã, phường, đặc khu</b> và Ban Quản lý các khu công nghiệp đôn đốc doanh nghiệp thực hiện.</p>
+  </div>
+
+  <div class="card" style="margin-bottom:14px">
+    <h3 style="margin-top:0">B. Báo cáo PCCC: màn hình đăng nhập thật</h3>
+    <p>Bước 1 của 8 bước PCCC: mở <a href="https://thuthapdulieu.csdlcbcs.vn/auth/login" target="_blank" rel="noopener">thuthapdulieu.csdlcbcs.vn</a>, đăng nhập bằng tên đăng nhập và mật khẩu của cơ sở do Công an cấp (nếu quên, bấm "Quên mật khẩu"). Các bước sau đăng nhập xem hình minh họa ở mục 3.</p>
+    <figure class="shot" style="margin:0;max-width:640px"><img src="hinh/pccc-dang-nhap.jpg" alt="Màn hình đăng nhập Hệ thống thu thập thông tin về cơ sở thuộc diện quản lý về PCCC và CNCH" style="width:100%;border:1px solid var(--line);border-radius:10px" loading="lazy"><figcaption class="cap"><b>Ảnh chụp thật</b> trang đăng nhập hệ thống (ngày 07/12/2026).</figcaption></figure>
+  </div>
+
+  <div class="card" style="margin-bottom:14px">
+    <h3 style="margin-top:0">C. Hà Nội và TP.HCM: công văn cấp phường, xã</h3>
+    <p>Sau khi bỏ cấp huyện, một số báo cáo gửi cho cấp xã, phường. Nội dung chính:</p>
+    <ul>
+      <li><b>Y tế lao động, TP.HCM:</b> báo cáo gửi về <b>trạm y tế phường, xã</b>; Công văn 2807/TTKSBT-SKCD-MT-BNN ngày 15/6/2026 của Trung tâm Kiểm soát bệnh tật kèm danh sách <b>168 trạm y tế</b> và email nhận. Công văn này dành cho kỳ 6 tháng đầu năm; kỳ cuối năm nên hỏi lại trạm y tế hoặc Trung tâm KSBT xem có công văn mới không.</li>
+      <li><b>Y tế lao động, Hà Nội:</b> Công văn 1431/KSBT-BNN ngày 23/6/2026 của Trung tâm KSBT Hà Nội (cho kỳ 6 tháng đầu năm).</li>
+      <li><b>ATVSLĐ, TP.HCM:</b> doanh nghiệp và UBND phường, xã đăng nhập phần mềm cơ sở dữ liệu ATVSLĐ của thành phố (theo Công văn 31721/SNV-VLATLĐ của Sở Nội vụ, nhận báo cáo từ 21/12/2026 đến trước 10/01/2027; bản lưu ở mục ATVSLĐ bên dưới).</li>
+      <li><b>Báo cáo công tác ATVSLĐ năm 2026, Hà Nội:</b> theo CV 8933/SNV-VLATLĐ, gửi Sở Nội vụ trước 05/12/2026.</li>
+    </ul>
+    <p><b>Chưa tìm thấy</b> công văn riêng của từng phường, xã ở Hà Nội và TP.HCM về các báo cáo cuối năm. Bạn gọi UBND phường, xã nơi đặt trụ sở (bộ phận phụ trách lao động, hoặc trạm y tế) để hỏi, hoặc gửi cho tôi công văn của phường để tôi thêm vào.</p>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">D. Bảng tra công văn theo 34 tỉnh, thành</h3>
+    <p style="font-size:14px">Cột 3 ghi công văn hướng dẫn của từng tỉnh. Ô ghi "chưa tìm thấy" nghĩa là chưa có công văn riêng được công bố, <b>không phải tỉnh đó không có</b>. Cột 4 là đường tìm nhanh trên Google theo từng tỉnh. Quy định chung: báo cáo ATVSLĐ và y tế lao động hạn <b>trước 10/01/2027</b>; BHTN <b>trước 15/01/2027</b>.</p>
+    <div class="tw"><table><thead><tr><th>#</th><th>Tỉnh, thành</th><th>Công văn của tỉnh</th><th>Tìm thêm</th></tr></thead><tbody>
+<tr><td>1</td><td><b>Hà Nội</b></td><td><b>Báo cáo sử dụng lao động năm 2026 (Mẫu 01/PLI):</b> hạn 05/12/2026 (đã qua), nộp trên congvieclam.hanoi.gov.vn. Công văn 8933/SNV-VLATLĐ (Sở Nội vụ, ban hành 11/2026): báo cáo ATVSLĐ năm 2026, <b>hạn trước 05/12/2026 (đã qua)</b>; y tế LĐ 6 tháng đầu năm: CV 1431/KSBT-BNN ngày 23/6/2026 (Trung tâm KSBT); TNLĐ: CV 10165/SNV-VLATLĐ · <a href="https://luatvietnam.vn/lao-dong/cong-van-8933-snv-vlatld-ha-noi-2026-bao-cao-dinh-ky-cong-tac-an-toan-ve-sinh-lao-dong-457390-d2.html" target="_blank" rel="noopener">xem nguồn</a></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20H%C3%A0%20N%E1%BB%99i%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=H%C3%A0%20N%E1%BB%99i%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>2</td><td><b>TP. Hồ Chí Minh</b></td><td><b>Báo cáo sử dụng lao động năm 2026:</b> CV 28771/SNV-VLATLĐ ngày 10/11/2026, hạn 05/12/2026 (đã qua). <b>Biến động lao động:</b> CV 19819/SNV-TTDVVL ngày 29/9/2026 (đã đọc bản gốc). Y tế LĐ 6 tháng đầu năm: CV 2807/TTKSBT-SKCD-MT-BNN ngày 15/6/2026 kèm danh sách 168 trạm y tế phường, xã. ATVSLĐ, TNLĐ, bảo hiểm thất nghiệp: CV 31721/SNV-VLATLĐ, <a href="tai-lieu/CV-31721-SNV.pdf" target="_blank" rel="noopener">xem bản lưu</a>; ATVSLĐ và TNLĐ nộp qua phần mềm của Sở Nội vụ</td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>3</td><td><b>Hải Phòng</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20H%E1%BA%A3i%20Ph%C3%B2ng%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=H%E1%BA%A3i%20Ph%C3%B2ng%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>4</td><td><b>Đà Nẵng</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20%C4%90%C3%A0%20N%E1%BA%B5ng%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=%C4%90%C3%A0%20N%E1%BA%B5ng%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>5</td><td><b>Cần Thơ</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20C%E1%BA%A7n%20Th%C6%A1%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=C%E1%BA%A7n%20Th%C6%A1%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>6</td><td><b>Huế</b></td><td>Công văn 7026/SNV-LĐVL (Sở Nội vụ): báo cáo định kỳ ATVSLĐ năm 2026, hạn <b>trước 10/01/2027</b> · <a href="https://luatvietnam.vn/lao-dong-tien-luong/danh-sach-van-ban-huong-dan-bao-cao-an-toan-ve-sinh-lao-dong-2026-cua-34-tinh-thanh-562-116104-article.html" target="_blank" rel="noopener">xem nguồn</a></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Hu%E1%BA%BF%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Hu%E1%BA%BF%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>7</td><td><b>Cao Bằng</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Cao%20B%E1%BA%B1ng%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Cao%20B%E1%BA%B1ng%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>8</td><td><b>Lạng Sơn</b></td><td>Công văn 4093/SNV-LĐVL (Sở Nội vụ): báo cáo định kỳ sử dụng lao động, tiền lương, ATVSLĐ, TNLĐ…; ATVSLĐ hạn <b>trước 10/01/2027</b> · <a href="https://luatvietnam.vn/lao-dong-tien-luong/danh-sach-van-ban-huong-dan-bao-cao-an-toan-ve-sinh-lao-dong-2026-cua-34-tinh-thanh-562-116104-article.html" target="_blank" rel="noopener">xem nguồn</a></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20L%E1%BA%A1ng%20S%C6%A1n%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=L%E1%BA%A1ng%20S%C6%A1n%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>9</td><td><b>Lai Châu</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Lai%20Ch%C3%A2u%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Lai%20Ch%C3%A2u%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>10</td><td><b>Điện Biên</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20%C4%90i%E1%BB%87n%20Bi%C3%AAn%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=%C4%90i%E1%BB%87n%20Bi%C3%AAn%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>11</td><td><b>Sơn La</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20S%C6%A1n%20La%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=S%C6%A1n%20La%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>12</td><td><b>Quảng Ninh</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Qu%E1%BA%A3ng%20Ninh%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Qu%E1%BA%A3ng%20Ninh%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>13</td><td><b>Thanh Hóa</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Thanh%20H%C3%B3a%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Thanh%20H%C3%B3a%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>14</td><td><b>Nghệ An</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Ngh%E1%BB%87%20An%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Ngh%E1%BB%87%20An%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>15</td><td><b>Hà Tĩnh</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20H%C3%A0%20T%C4%A9nh%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=H%C3%A0%20T%C4%A9nh%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>16</td><td><b>Tuyên Quang</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Tuy%C3%AAn%20Quang%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Tuy%C3%AAn%20Quang%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>17</td><td><b>Lào Cai</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20L%C3%A0o%20Cai%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=L%C3%A0o%20Cai%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>18</td><td><b>Thái Nguyên</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Th%C3%A1i%20Nguy%C3%AAn%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Th%C3%A1i%20Nguy%C3%AAn%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>19</td><td><b>Phú Thọ</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Ph%C3%BA%20Th%E1%BB%8D%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Ph%C3%BA%20Th%E1%BB%8D%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>20</td><td><b>Bắc Ninh</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20B%E1%BA%AFc%20Ninh%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=B%E1%BA%AFc%20Ninh%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>21</td><td><b>Hưng Yên</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20H%C6%B0ng%20Y%C3%AAn%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=H%C6%B0ng%20Y%C3%AAn%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>22</td><td><b>Ninh Bình</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Ninh%20B%C3%ACnh%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Ninh%20B%C3%ACnh%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>23</td><td><b>Quảng Trị</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Qu%E1%BA%A3ng%20Tr%E1%BB%8B%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Qu%E1%BA%A3ng%20Tr%E1%BB%8B%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>24</td><td><b>Quảng Ngãi</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Qu%E1%BA%A3ng%20Ng%C3%A3i%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Qu%E1%BA%A3ng%20Ng%C3%A3i%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>25</td><td><b>Gia Lai</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Gia%20Lai%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Gia%20Lai%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>26</td><td><b>Khánh Hòa</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20Kh%C3%A1nh%20H%C3%B2a%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=Kh%C3%A1nh%20H%C3%B2a%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>27</td><td><b>Lâm Đồng</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20L%C3%A2m%20%C4%90%E1%BB%93ng%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=L%C3%A2m%20%C4%90%E1%BB%93ng%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>28</td><td><b>Đắk Lắk</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20%C4%90%E1%BA%AFk%20L%E1%BA%AFk%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=%C4%90%E1%BA%AFk%20L%E1%BA%AFk%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>29</td><td><b>Đồng Nai</b></td><td>Công văn 9881/SNV-LĐ (3 báo cáo lao động, ATVSLĐ qua biểu mẫu trực tuyến, hạn <b>trước 25/12/2026</b>) và 9876/SNV-LĐ (thưởng Tết 2027) · <a href="https://mccgroupvn.com/tong-hop-8-loai-bao-cao-doanh-nghiep-can-thuc-hien/" target="_blank" rel="noopener">xem nguồn</a></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20%C4%90%E1%BB%93ng%20Nai%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=%C4%90%E1%BB%93ng%20Nai%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>30</td><td><b>Tây Ninh</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20T%C3%A2y%20Ninh%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=T%C3%A2y%20Ninh%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>31</td><td><b>Vĩnh Long</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20V%C4%A9nh%20Long%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=V%C4%A9nh%20Long%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>32</td><td><b>Đồng Tháp</b></td><td>Báo cáo ATVSLĐ năm 2026: nộp qua biểu mẫu trực tuyến của Sở Nội vụ, hạn trước 25/12/2026. Báo cáo tai nạn lao động: gửi bản giấy về Sở Nội vụ (375-379 Hùng Vương, phường Đạo Thạnh) hoặc email laodongvieclamdongthap@gmail.com, hạn trước 10/01/2027.</td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20%C4%90%E1%BB%93ng%20Th%C3%A1p%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=%C4%90%E1%BB%93ng%20Th%C3%A1p%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>33</td><td><b>An Giang</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20An%20Giang%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=An%20Giang%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+<tr><td>34</td><td><b>Cà Mau</b></td><td><span class="mut">Chưa tìm thấy công văn riêng năm 2026 trong nguồn công khai. Áp dụng quy định chung: nộp Sở Nội vụ và Sở Y tế theo Thông tư 07/2016.</span></td><td><a href="https://www.google.com/search?q=S%E1%BB%9F%20N%E1%BB%99i%20v%E1%BB%A5%20C%C3%A0%20Mau%20c%C3%B4ng%20v%C4%83n%20b%C3%A1o%20c%C3%A1o%20an%20to%C3%A0n%20v%E1%BB%87%20sinh%20lao%20%C4%91%E1%BB%99ng%20n%C4%83m%202026" target="_blank" rel="noopener">ATVSLĐ</a> · <a href="https://www.google.com/search?q=C%C3%A0%20Mau%20th%C3%B4ng%20b%C3%A1o%20bi%E1%BA%BFn%20%C4%91%E1%BB%99ng%20lao%20%C4%91%E1%BB%99ng%20Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20374/2025%20Trung%20t%C3%A2m%20d%E1%BB%8Bch%20v%E1%BB%A5%20vi%E1%BB%87c%20l%C3%A0m" target="_blank" rel="noopener">Biến động LĐ</a></td></tr>
+</tbody></table></div>
+  </div>
+</section>
+
+<section class="blk" id="nguon">
+  <h2><span class="n">8</span>Nguồn văn bản và hướng dẫn</h2>
+  <div class="card" style="font-size:14.5px">
+    <ul style="margin:0;padding-left:1.1em;display:grid;gap:4px">
+      <li>Nghị định 105/2025/NĐ-CP (PCCC, CNCH) – Điều 14, Mẫu PC04 Phụ lục VIII: <a href="https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Nghi-dinh-105-2025-ND-CP-huong-dan-Luat-Phong-chay-chua-chay-va-cuu-nan-cuu-ho-657317.aspx" target="_blank" rel="noopener">thuvienphapluat.vn</a></li>
+      <li>Hệ thống thu thập thông tin cơ sở PCCC: <a href="https://thuthapdulieu.csdlcbcs.vn/auth/login" target="_blank" rel="noopener">thuthapdulieu.csdlcbcs.vn</a></li>
+      <li>Nghị định 347/2026/NĐ-CP (sửa đổi, trong đó có mẫu PC01): <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/347_2026_nd-cp_08092026_7-signed.signed.pdf" target="_blank" rel="noopener">chinhphu.vn</a></li>
+      <li>Nghị định 129/2025/NĐ-CP Điều 71 và Mẫu 01/PLI Nghị định 145/2020/NĐ-CP (báo cáo sử dụng lao động); nộp qua <a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener">Cổng Dịch vụ công Quốc gia</a></li>
+      <li>Nghị định 145/2020/NĐ-CP Điều 31, Mẫu 09/PLIII (cho thuê lại lao động)</li>
+      <li>Thông tư 07/2016/TT-BLĐTBXH Điều 10, Phụ lục II (báo cáo ATVSLĐ); danh sách công văn địa phương: <a href="https://luatvietnam.vn/lao-dong-tien-luong/danh-sach-van-ban-huong-dan-bao-cao-an-toan-ve-sinh-lao-dong-2026-cua-34-tinh-thanh-562-116104-article.html" target="_blank" rel="noopener">luatvietnam.vn</a></li>
+      <li>Nghị định 39/2016/NĐ-CP Phụ lục XII (báo cáo tai nạn lao động)</li>
+      <li>Thông tư 19/2016/TT-BYT Điều 10, Phụ lục 8 (y tế lao động); Thông tư 58/2026/TT-BYT áp dụng cho kỳ sau: <a href="https://luatvietnam.vn/lao-dong-tien-luong/han-nop-bao-cao-y-te-lao-dong-nam-2026-la-khi-nao-562-116727-article.html" target="_blank" rel="noopener">luatvietnam.vn</a></li>
+      <li>Nghị định 374/2025/NĐ-CP Điều 32 khoản 7, khoản 10 (báo cáo BHTN, thông báo biến động lao động Mẫu 33): <a href="https://vbpl.vn/TW/Lists/vbpq/Attachments/186281/374_2025_ND-CP_688344.doc" target="_blank" rel="noopener">vbpl.vn</a></li>
+      <li>Nghị định 399/2026/NĐ-CP (lương tối thiểu từ 01/01/2027); Thông báo 11483/TB-BNV (lịch nghỉ Tết 2027)</li>
+      <li>Nghị định 283/2026/NĐ-CP (xử phạt lao động, BHXH, hiệu lực 10/9/2026); Nghị định 106/2025/NĐ-CP (xử phạt PCCC)</li>
+    </ul>
+    <p class="src">Tra cứu ngày 07/12/2026. Trước khi nộp, xem công văn của địa phương. Trang mang tính hướng dẫn, không thay thế văn bản pháp luật.</p>
+  </div>
+</section>
+
+<p class="foot">Hồ sơ lập ngày 07/12/2026 · <a href="https://zalo.me/g/vrytgzvrfmytgoshboa9">Nhóm Zalo hỗ trợ 100.000đ/tháng</a> · <a href="index.html#home">Về trang chính</a></p>
+</main>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ST={get(k,d){try{const v=localStorage.getItem('sosbc_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('sosbc_'+k,JSON.stringify(v))}catch(e){}}};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(t._h);t._h=setTimeout(()=>t.hidden=true,2600)};
+const WD=['Chủ nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'];
+const dt=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const dmy=s=>{const d=dt(s);return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')};
+const today=new Date();today.setHours(0,0,0,0);
+const left=s=>Math.round((dt(s)-today)/864e5);
+
+/* ---------- Lịch ---------- */
+const TL=[
+ {d:'2026-12-04',t:'Báo cáo tình hình sử dụng lao động – Mẫu 01/PLI',s:'Hạn trước 05/12/2026. Chưa nộp thì nộp ngay.',a:'#r-pli',k:'ld'},
+ {d:'2026-12-14',t:'Báo cáo kết quả công tác PCCC, CNCH – Mẫu PC04',s:'Hạn trước 15/12/2026. Nộp trên hệ thống CSDL PCCC hoặc gửi cơ quan quản lý.',a:'#pccc',k:'pccc'},
+ {d:'2026-12-19',t:'Báo cáo hoạt động cho thuê lại lao động – Mẫu 09/PLIII',s:'Hạn trước 20/12/2026 (Chủ nhật). Nộp giấy nên gửi trước Thứ Sáu 18/12.',a:'#r-ctl',k:'ctl'},
+ {d:'2026-12-31',t:'Đóng BHXH, BHYT, BHTN, kinh phí công đoàn tháng 11/2026',s:'Chậm nhất ngày cuối tháng tiếp theo.',a:'#viec-thang',k:'ld',ev:1},
+ {d:'2027-01-01',t:'Áp dụng lương tối thiểu vùng mới (Nghị định 399/2026)',s:'Rà soát lương, mức đóng BHXH từ tháng 01/2027.',a:'#viec-thang',k:'ld',ev:1},
+ {d:'2027-01-05',t:'Thông báo lịch nghỉ Tết Nguyên đán cho người lao động',s:'Trước ít nhất 30 ngày nếu nghỉ từ 04/02/2027.',a:'#viec-thang',k:'ld',ev:1},
+ {d:'2027-01-09',t:'Báo cáo công tác an toàn, vệ sinh lao động năm 2026',s:'Hạn trước 10/01/2027 (Chủ nhật). Một số tỉnh yêu cầu sớm hơn.',a:'#r-atvsld',k:'ld'},
+ {d:'2027-01-09',t:'Báo cáo tổng hợp tình hình tai nạn lao động năm 2026',s:'Hạn trước 10/01/2027, kể cả khi không có tai nạn.',a:'#r-tnld',k:'ld'},
+ {d:'2027-01-09',t:'Báo cáo y tế lao động năm 2026',s:'Hạn trước 10/01/2027. Gửi trung tâm y tế nơi đặt trụ sở.',a:'#r-ytld',k:'ld'},
+ {d:'2027-01-14',t:'Báo cáo tình hình tham gia bảo hiểm thất nghiệp năm 2026',s:'Hạn trước 15/01/2027, gửi Sở Nội vụ.',a:'#r-bhtn',k:'bhtn'},
+ {d:'2027-01-31',t:'Đóng BHXH, BHYT, BHTN, kinh phí công đoàn tháng 12/2026',s:'31/01 là Chủ nhật – chuyển tiền trước Thứ Sáu 29/01 cho chắc.',a:'#viec-thang',k:'ld',ev:1},
+ {d:'2027-03-31',t:'Quyết toán thuế TNCN năm 2026 (tổ chức trả thu nhập)',s:'Chuẩn bị từ tháng 01/2027: giấy ủy quyền, chứng từ khấu trừ.',a:'#r-tncn',k:'ld'}
+];
+function badge(s,ev){const n=left(s);if(n<0)return['past','Đã qua hạn'];if(n===0)return['soon','Hôm nay'];if(ev&&n>30)return['ev','Còn '+n+' ngày'];return[n<=7?'soon':n<=21?'mid':'far','Còn '+n+' ngày']}
+function renderTL(){$('#tl').innerHTML=TL.map(x=>{const[c,l]=badge(x.d,x.ev);const d=dt(x.d);return `<li class="${c==='past'?'past':c==='soon'?'soon':''}" data-k="${x.k}"><div class="d">${dmy(x.d)}<small>${WD[d.getDay()]}${d.getFullYear()!==2026?' · '+d.getFullYear():''}</small></div><div class="t"><a href="${x.a}" style="color:inherit;text-decoration:none">${esc(x.t)}</a><small>${esc(x.s)}</small></div><span class="bdg ${c}">${l}</span></li>`}).join('');
+ const nx=TL.filter(x=>!x.ev&&left(x.d)>=0)[0];
+ $('#next').innerHTML=nx?`<span>Hạn gần nhất</span><b>${left(nx.d)===0?'Hôm nay':left(nx.d)+' ngày'}</b><span>${esc(nx.t)} · chậm nhất ${dmy(nx.d)}</span>`:'<span>Đã qua các hạn trong danh sách</span>';}
+
+/* ---------- Các báo cáo ---------- */
+const R=[
+ {id:'r-pli',k:'ld',ic:'01',t:'Báo cáo tình hình sử dụng lao động – Mẫu 01/PLI',h:'Trước 05/12/2026 – ĐÃ QUA HẠN',
+  who:'Mọi người sử dụng lao động có thuê mướn, sử dụng người lao động: doanh nghiệp, chi nhánh, văn phòng đại diện, hợp tác xã, hộ kinh doanh, cá nhân.',
+  cc:'Khoản 2 Điều 12 Bộ luật Lao động 2019; Điều 71 Nghị định 129/2025/NĐ-CP (quy định lại khoản 2 Điều 4 Nghị định 145/2020/NĐ-CP). Kỳ hằng năm nộp trước 05/12, kỳ 6 tháng nộp trước 05/6.',
+  mau:'Mẫu số 01/PLI Phụ lục I Nghị định 145/2020/NĐ-CP: mỗi người lao động một dòng (họ tên, mã số BHXH, chức danh, vị trí việc làm, tiền lương, loại hợp đồng, thời điểm đóng BHXH…).',
+  noi:'Sở Nội vụ nơi đặt trụ sở, chi nhánh, văn phòng đại diện; đồng thời thông báo cơ quan BHXH khu vực. Doanh nghiệp trong khu công nghiệp, khu kinh tế theo hướng dẫn của Ban quản lý. TP.HCM: Công văn 28771/SNV-VLATLĐ ngày 10/11/2026 (số liệu đến 15/11/2026; nộp qua Cổng Dịch vụ công Quốc gia, chỉ khi không nộp được thì gửi Google Form của Sở Nội vụ; sau hạn Sở không tiếp nhận). Hà Nội: nộp trên Cổng thông tin việc làm Hà Nội (congvieclam.hanoi.gov.vn), file PDF có chữ ký số hợp lệ hoặc bản quét đủ chữ ký, dấu; nộp thành công trên cổng thì không phải gửi bản giấy.',
+  st:['Đăng nhập Cổng Dịch vụ công Quốc gia bằng tài khoản doanh nghiệp (chữ ký số).','Tìm dịch vụ khai báo tình hình sử dụng lao động (liên thông BHXH – lao động). Nếu không thấy nút nộp, theo hướng dẫn địa phương có thể mở trực tiếp: vpcp.dichvucong.gov.vn/p/home/dvc-lien-thong-bhxh-ldtbxh-khai-bao.html','Chọn cơ quan nhận là Sở Nội vụ nơi đặt trụ sở; khai hoặc tải file Mẫu 01/PLI.','Ký số, nộp và lưu mã hồ sơ.','Không nộp được trực tuyến thì gửi bản giấy Mẫu 01/PLI đến Sở Nội vụ; một số tỉnh có link biểu mẫu riêng – xem mục "Link nộp 34 tỉnh, thành" trên trang chính.'],
+  pre:['Danh sách lao động đến kỳ báo cáo, hợp đồng lao động, bảng lương','Dữ liệu báo tăng, giảm BHXH để đối chiếu','Tài khoản DVC và chữ ký số còn hạn'],
+  err:['Nộp đúng ngày 05/12 là đã trễ (hạn "trước ngày")','Ghi "Kính gửi Sở Lao động – TB&XH" theo mẫu cũ','Số liệu lệch dữ liệu BHXH'],
+  note:'Chưa nộp: nộp ngay để giảm rủi ro. TP.HCM nêu rõ sau 05/12 Sở không tiếp nhận, nên gọi Sở Nội vụ hỏi xử lý nộp trễ. Không báo cáo hoặc báo cáo chậm bị phạt 5–10 triệu đồng (điểm c khoản 2 Điều 11 Nghị định 283/2026/NĐ-CP, hiệu lực 10/9/2026; tổ chức bị phạt gấp đôi mức của cá nhân).'},
+ {id:'r-ctl',k:'ctl',ic:'09',t:'Báo cáo tình hình hoạt động cho thuê lại lao động – Mẫu 09/PLIII',h:'Trước 20/12/2026 (chậm nhất Thứ Bảy 19/12)',
+  who:'Chỉ doanh nghiệp được cấp giấy phép hoạt động cho thuê lại lao động.',
+  cc:'Điều 31 Nghị định 145/2020/NĐ-CP (đã sửa đổi): báo cáo 6 tháng trước 20/6, báo cáo năm trước 20/12.',
+  mau:'Mẫu số 09/PLIII Phụ lục III Nghị định 145/2020/NĐ-CP.',
+  noi:'Chủ tịch UBND cấp tỉnh và Sở Nội vụ nơi đặt trụ sở; gửi thêm địa phương nơi cho thuê lại nếu hoạt động ở tỉnh khác; Ban quản lý khu công nghệ cao nếu đặt trụ sở hoặc hoạt động trong khu.',
+  st:['Tổng hợp số lao động cho thuê lại, bên thuê lại, công việc, tiền lương bình quân, tình hình thực hiện hợp đồng trong năm.','Lập Mẫu 09/PLIII, người đại diện ký, đóng dấu.','Gửi theo kênh Sở Nội vụ hướng dẫn (trực tiếp, bưu chính hoặc trực tuyến); giữ chứng từ gửi.'],
+  pre:['Danh sách hợp đồng cho thuê lại còn hiệu lực trong năm','Bảng lương lao động thuê lại','Giấy phép và văn bản ký quỹ'],
+  err:['Nộp giấy vào cuối tuần (20/12 là Chủ nhật)','Bỏ sót địa phương nơi cho thuê lại']},
+ {id:'r-atvsld',k:'ld',ic:'AT',t:'Báo cáo công tác an toàn, vệ sinh lao động năm 2026',h:'Trước 10/01/2027 (10/01 là Chủ nhật)',
+  who:'Người sử dụng lao động (doanh nghiệp, cơ sở sản xuất kinh doanh).',
+  cc:'Điều 10 Thông tư 07/2016/TT-BLĐTBXH; biểu mẫu Phụ lục II của thông tư này.',
+  mau:'Phụ lục II Thông tư 07/2016/TT-BLĐTBXH: số lao động, lao động nữ, lao động làm nghề nặng nhọc, độc hại; tai nạn lao động; bệnh nghề nghiệp; huấn luyện; khám sức khỏe; quan trắc; chi phí ATVSLĐ… Mẫu in sẵn còn ghi "Sở Lao động – Thương binh và Xã hội": sửa thành Sở Nội vụ.',
+  noi:'Sở Nội vụ nơi đặt trụ sở (gửi cả Sở Y tế). Kênh nộp (giấy, email, link) theo công văn của từng tỉnh.',
+  st:['Tìm công văn hướng dẫn báo cáo ATVSLĐ năm 2026 của Sở Nội vụ tỉnh mình để biết hạn và kênh nộp.','Tổng hợp số liệu ATVSLĐ năm 2026 theo Phụ lục II.','Người đại diện ký, đóng dấu; gửi theo kênh được hướng dẫn; lưu chứng từ.'],
+  pre:['Danh sách lao động, lao động nặng nhọc độc hại','Hồ sơ huấn luyện ATVSLĐ, khám sức khỏe, quan trắc môi trường','Chi phí thực hiện kế hoạch ATVSLĐ năm 2026'],
+  err:['Bỏ qua công văn địa phương có hạn sớm hơn','Ghi nhầm cơ quan nhận theo mẫu cũ'],
+  note:'Hạn riêng một số địa phương (theo công văn từng địa phương): Hà Nội trước 05/12/2026 (CV 8933/SNV-VLATLĐ); Đồng Nai trước 25/12/2026 (CV 9881/SNV-LĐ); TP Huế (CV 7026/SNV-LĐVL) và Lạng Sơn (CV 4093/SNV-LĐVL) trước 10/01/2027. Không báo cáo hoặc báo cáo không đúng hạn: phạt cá nhân 1–3 triệu đồng, tổ chức gấp đôi (khoản 2 Điều 31 Nghị định 283/2026/NĐ-CP).'},
+ {id:'r-tnld',k:'ld',ic:'TN',t:'Báo cáo tổng hợp tình hình tai nạn lao động năm 2026',h:'Trước 10/01/2027',
+  who:'Người sử dụng lao động, kể cả khi trong năm không xảy ra tai nạn lao động (ghi số 0).',
+  cc:'Nghị định 39/2016/NĐ-CP: báo cáo năm gửi trước ngày 10/01 năm sau theo Phụ lục XII.',
+  mau:'Phụ lục XII Nghị định 39/2016/NĐ-CP; số liệu từ 01/01/2026 đến 31/12/2026.',
+  noi:'Sở Nội vụ nơi đặt trụ sở chính. Hình thức: trực tiếp, fax, bưu điện hoặc thư điện tử (hoặc kênh trực tuyến địa phương hướng dẫn).',
+  st:['Thống kê số vụ, số người bị tai nạn, mức độ, nguyên nhân, thiệt hại, số ngày nghỉ trong năm.','Lập Phụ lục XII, ký, đóng dấu.','Gửi Sở Nội vụ; lưu chứng từ gửi.'],
+  pre:['Sổ theo dõi tai nạn lao động, biên bản điều tra (nếu có)','Chi phí y tế, bồi thường, trợ cấp đã chi'],
+  err:['Không nộp vì "không có tai nạn"','Lấy số liệu 6 tháng cuối thay vì cả năm']},
+ {id:'r-ytld',k:'ld',ic:'YT',t:'Báo cáo y tế lao động năm 2026',h:'Trước 10/01/2027',
+  who:'Cơ sở lao động (doanh nghiệp, đơn vị sử dụng lao động).',
+  cc:'Điều 10 Thông tư 19/2016/TT-BYT: báo cáo 6 tháng đầu năm nộp trước ngày 05/7, báo cáo năm nộp trước ngày 10/01 năm sau. Khoản 2 Điều 8 Thông tư 19/2025/TT-BYT: trung tâm y tế và trạm y tế cấp xã tiếp tục nhận báo cáo cho đến khi Bộ Y tế ban hành hướng dẫn thay thế.',
+  mau:'Mẫu 08: Phụ lục 8 Thông tư 19/2016/TT-BYT – Mẫu báo cáo y tế lao động của cơ sở lao động (10 phần: thông tin chung, điều kiện lao động, nghỉ ốm và tai nạn, bệnh nghề nghiệp, tình hình bệnh tật, phân loại sức khỏe, huấn luyện, kinh phí, kiến nghị). Tải file Word ở mục Biểu mẫu bên dưới.',
+  noi:'Trung tâm y tế (nay thường là trạm y tế cấp xã hoặc trung tâm kiểm soát bệnh tật theo địa phương) nơi đặt trụ sở chính; cơ sở thuộc bộ, ngành gửi thêm đơn vị quản lý y tế của bộ, ngành. Pháp luật chưa quy định hình thức nộp trực tuyến cho báo cáo này: nộp trực tiếp hoặc theo công văn hướng dẫn của địa phương (TP.HCM từng dùng biểu mẫu trực tuyến cho kỳ 6 tháng).',
+  st:['Hỏi trung tâm y tế khu vực kênh nhận báo cáo (giấy, email hay biểu mẫu trực tuyến).','Lập Phụ lục 8 theo số liệu năm 2026, ký, đóng dấu.','Gửi và lưu chứng từ.'],
+  pre:['Kết quả khám sức khỏe định kỳ, khám bệnh nghề nghiệp','Kết quả quan trắc môi trường lao động','Hồ sơ sơ cứu, cấp cứu, tủ thuốc'],
+  err:['Dùng mẫu của Thông tư 58/2026 cho kỳ năm 2026 (Thông tư 58 chỉ áp dụng từ 15/01/2027)','Quên điền Phần II (điều kiện lao động) hoặc để trống ô thay vì ghi 0','Tỷ lệ % tính sai mẫu số ở Phần III (xem chú thích cột 2, 6, 10, 14)'],
+  note:'Từ 15/01/2027, quy định nộp báo cáo y tế lao động định kỳ tại Điều 10 Thông tư 19/2016/TT-BYT bị bãi bỏ theo khoản 2 Điều 20 Thông tư 58/2026/TT-BYT; báo cáo năm theo Mẫu 01 Phụ lục VII, gửi trước 15/01 năm sau đến cơ quan chuyên môn về y tế thuộc UBND cấp tỉnh. Kỳ năm 2026 vẫn theo Thông tư 19/2016.'},
+ {id:'r-bhtn',k:'bhtn',ic:'TN',t:'Báo cáo tình hình tham gia bảo hiểm thất nghiệp năm 2026',h:'Trước 15/01/2027 (chậm nhất Thứ Năm 14/01)',
+  who:'Người sử dụng lao động có người lao động thuộc diện tham gia bảo hiểm thất nghiệp.',
+  cc:'Khoản 7 Điều 32 Nghị định 374/2025/NĐ-CP (hiệu lực 01/01/2026): trước ngày 15/01 hằng năm báo cáo Sở Nội vụ về tình hình tham gia BHTN của năm trước. Nghị định không ban hành mẫu cho báo cáo này.',
+  mau:'Không có mẫu riêng. Gợi ý nội dung: số lao động thuộc diện tham gia BHTN đầu năm, cuối năm; tăng, giảm trong năm; số đã tham gia; quỹ tiền lương đóng BHTN; số tiền đã đóng. (Mẫu số 35 là báo cáo của tổ chức dịch vụ việc làm công, không phải của doanh nghiệp.)',
+  noi:'Sở Nội vụ nơi đặt trụ sở. Kênh nộp theo hướng dẫn của Sở; hỏi trước nếu tỉnh có biểu mẫu riêng.',
+  st:['Xuất dữ liệu đóng BHTN cả năm từ phần mềm BHXH, đối chiếu thông báo kết quả đóng của cơ quan BHXH.','Lập công văn báo cáo theo nội dung gợi ý, ký, đóng dấu.','Gửi Sở Nội vụ, lưu chứng từ.'],
+  pre:['Thông báo kết quả đóng BHXH, BHYT, BHTN tháng 12/2026','Danh sách lao động tăng, giảm trong năm'],
+  err:['Nhầm với Mẫu số 35 của cơ quan dịch vụ việc làm']},
+ {id:'r-bd50',k:'bd50',ic:'33',t:'Thông báo biến động lao động (tăng hoặc giảm từ 50 người) – Mẫu 33',h:'Khi phát sinh',
+  who:'Người sử dụng lao động có số lao động tăng hoặc giảm từ 50 người trở lên (thường gặp cuối năm khi hết hợp đồng hàng loạt).',
+  cc:'Khoản 10 Điều 32 Nghị định 374/2025/NĐ-CP.',
+  mau:'Mẫu số 33 Nghị định 374/2025/NĐ-CP.',
+  noi:'Trung tâm Dịch vụ việc làm (tổ chức dịch vụ việc làm công) nơi đặt trụ sở. TP.HCM: biểu mẫu trực tuyến theo Công văn 19819/SNV-TTDVVL (xem mục Hướng dẫn từng bước và công văn theo tỉnh).',
+  st:['Theo dõi số lao động tăng, giảm; khi chạm ngưỡng 50 người thì lập Mẫu 33.','Ký, đóng dấu, quét PDF; kèm file Excel danh sách.','Gửi Trung tâm Dịch vụ việc làm theo kênh của tỉnh (xem bảng tra), lưu chứng từ.'],
+  pre:['Danh sách lao động tăng, giảm, lý do'],err:['Quên thông báo khi cắt giảm cuối năm']},
+ {id:'r-tet',k:'ld',ic:'TL',t:'Báo cáo tiền lương năm 2026, thưởng Tết 2027 theo công văn địa phương',h:'Theo công văn từng tỉnh',
+  who:'Doanh nghiệp được Sở Nội vụ đề nghị báo cáo (nhiều tỉnh gửi cho tất cả doanh nghiệp trên địa bàn).',
+  cc:'Hướng dẫn của Bộ Nội vụ và công văn Sở Nội vụ từng tỉnh. Phần lớn tỉnh đặt hạn trong tháng 11/2026; kiểm tra tỉnh mình còn mở tiếp nhận không.',
+  mau:'Phiếu hoặc biểu mẫu kèm công văn của Sở Nội vụ: tiền lương bình quân, cao nhất, thấp nhất năm 2026; thưởng Tết Dương lịch và Tết Nguyên đán 2027 dự kiến.',
+  noi:'Sở Nội vụ – thường qua link biểu mẫu trực tuyến.',
+  st:['Mở mục "Link nộp 34 tỉnh, thành" và lịch báo cáo trên trang chính để xem công văn, hạn của tỉnh mình.','Lấy số liệu từ bảng lương và kế hoạch thưởng Tết đã duyệt.','Nộp theo link, chụp màn hình xác nhận.'],
+  pre:['Bảng lương 12 tháng 2026','Kế hoạch thưởng Tết đã được duyệt'],err:['Báo cáo số thưởng chưa được duyệt']},
+ {id:'r-tncn',k:'ld',ic:'QT',t:'Chuẩn bị quyết toán thuế TNCN năm 2026',h:'Hạn nộp chậm nhất 31/03/2027',
+  who:'Tổ chức trả thu nhập từ tiền lương, tiền công; quyết toán thay cho người lao động ủy quyền.',
+  cc:'Luật Quản lý thuế 108/2025/QH15 (hiệu lực 01/7/2026) và văn bản hướng dẫn; thời hạn theo nguyên tắc ngày cuối tháng thứ 3 sau năm tính thuế (31/3/2027). Giảm trừ gia cảnh năm 2026: 15,5 triệu đồng/tháng bản thân, 6,2 triệu đồng/tháng mỗi người phụ thuộc (Nghị quyết 110/2025/UBTVQH15).',
+  mau:'Tờ khai quyết toán của tổ chức trả thu nhập và phụ lục (phối hợp kế toán); giấy ủy quyền quyết toán của người lao động.',
+  noi:'Cơ quan thuế quản lý trực tiếp, nộp qua hệ thống thuế điện tử.',
+  st:['Tháng 01/2027: gửi người lao động mẫu giấy ủy quyền quyết toán, nhận lại bản ký.','Rà soát đăng ký người phụ thuộc, mã số thuế cá nhân.','Chốt bảng lương, thưởng 2026 và số thuế đã khấu trừ, chuyển kế toán lập tờ khai.'],
+  pre:['Bảng lương, thưởng 12 tháng 2026','Danh sách người phụ thuộc','Chứng từ khấu trừ thuế đã cấp'],err:['Nhận ủy quyền của người có thu nhập vãng lai ở nơi khác không đủ điều kiện']}
+];
+/* ---------- Hướng dẫn chi tiết từng bước, ảnh chụp cổng nộp và liên kết (cập nhật 07/12/2026) ---------- */
+const TVPL='https://thuvienphapluat.vn/van-ban/';
+const CDN='https://cdn.thuvienphapluat.vn/';
+const GUIDE={
+ 'r-pli':{
+  dien:[["Mục (1) Kính gửi","Sở Nội vụ và cơ quan bảo hiểm xã hội khu vực nơi đặt trụ sở, chi nhánh, văn phòng đại diện."],["Cột 1–6","STT; họ và tên theo CCCD hoặc hồ sơ nhân sự; mã số BHXH; ngày tháng năm sinh theo CCCD; giới tính (Nam hoặc Nữ); số CCCD hoặc hộ chiếu còn hiệu lực."],["Cột 7–11 Vị trí việc làm","Cột 7: cấp bậc, chức vụ, công việc đang làm. Cột 8–11: đánh dấu đúng nhóm nghề – nhà quản lý; chuyên môn kỹ thuật bậc cao (đại học trở lên); chuyên môn kỹ thuật bậc trung (cao đẳng, trung cấp); khác."],["Cột 12–17 Tiền lương","Hệ số lương theo thang bảng lương của đơn vị (nếu có); phụ cấp chức vụ; thâm niên vượt khung (%); thâm niên nghề (%); các khoản phụ cấp lương (xăng xe, điện thoại, ăn trưa…); các khoản bổ sung khác ngoài lương."],["Cột 18–19","Ngày bắt đầu và ngày kết thúc làm nghề, công việc nặng nhọc, độc hại (chỉ điền với người thuộc diện này)."],["Cột 20–24 Hợp đồng lao động","Cột 20: ngày bắt đầu hợp đồng không xác định thời hạn. Cột 21–22: ngày bắt đầu và ngày kết thúc hợp đồng xác định thời hạn. Cột 23–24: ngày bắt đầu và kết thúc loại hợp đồng khác (dưới 1 tháng, thử việc…)."],["Cột 25–26 BHXH","Thời điểm bắt đầu đóng BHXH, BHYT, BHTN; thời điểm kết thúc đóng nếu người lao động đã nghỉ việc."],["Cột 27 Ghi chú","Thông tin bổ sung: nghỉ thai sản, nghỉ không lương, thử việc hoặc nội dung cần lưu ý."],["Cuối mẫu","Dòng tổng; người đại diện doanh nghiệp ký, đóng dấu. Dữ liệu từng người phải khớp hợp đồng lao động, bảng lương và hồ sơ báo tăng, giảm BHXH."],["Doanh nghiệp trong khu công nghiệp, khu kinh tế","Ngoài Sở Nội vụ và cơ quan BHXH, gửi thêm Ban quản lý khu công nghiệp, khu kinh tế để theo dõi."]],
+  st:['Từ ngày 29/5/2026 Cổng Dịch vụ công Quốc gia do Trung tâm Dữ liệu quốc gia (Bộ Công an) vận hành tại dichvucong.gov.vn; cổng cũ vpcp.dichvucong.gov.vn được duy trì trong thời gian chuyển đổi và vẫn có thủ tục này. Mở vpcp.dichvucong.gov.vn, bấm "Đăng nhập" (góc phải trên) bằng tài khoản định danh của doanh nghiệp.',
+   'Gõ vào ô tìm kiếm: "báo cáo tình hình sử dụng lao động", bấm Enter. Nếu kết quả trống, bấm lại biểu tượng kính lúp hoặc mở thẳng trang thủ tục (liên kết bên dưới).',
+   'Chọn đúng thủ tục "Thủ tục liên thông đăng ký điều chỉnh đóng bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp và báo cáo tình hình sử dụng lao động" (mã 3.000153). Không chọn nhầm thủ tục đăng ký đóng BHXH thông thường.',
+   'Bấm "Nộp trực tuyến", chọn cơ quan nhận báo cáo lao động là Sở Nội vụ nơi đặt trụ sở, chi nhánh hoặc văn phòng đại diện, bấm "Đăng ký". Thấy thông báo thành công thì bấm "Thoát".',
+   'Nhập biểu mẫu khai báo và gửi hồ sơ trên hệ thống BHXH. Sau đó Cổng tự lấy dữ liệu lao động từ cơ sở dữ liệu BHXH và gửi báo cáo về hệ thống một cửa của địa phương theo kỳ báo cáo.',
+   'Lưu mã hồ sơ, chụp màn hình thông báo thành công; vào mục tra cứu hồ sơ trên Cổng để kiểm tra trạng thái.',
+   'Hà Nội: Trung tâm Dịch vụ việc làm Hà Nội mở kênh chuyên trách hces.vn (4 bước: nhập mã số thuế và thông tin liên hệ, nhận mã xác minh qua email → nhập danh sách lao động thủ công bằng nút "Thêm người" hoặc "Tải file mẫu" rồi "Import Excel" → bấm "Tiếp tục", đính kèm PDF báo cáo có chữ ký, dấu → kiểm tra và bấm "Nộp báo cáo"). Kênh hces.vn đã đóng; congvieclam.hanoi.gov.vn đóng tiếp nhận kỳ năm 2026 trong ngày 07/12/2026.',
+   'TP.HCM: theo Công văn 28771/SNV-VLATLĐ, nộp qua Cổng Dịch vụ công Quốc gia; chỉ khi không nộp được mới dùng Google Form của Sở Nội vụ. Sau hạn 05/12/2026 Sở không tiếp nhận.',
+   'Kỳ tiếp theo: báo cáo 6 tháng đầu năm 2027 nộp trước 05/6/2027, làm theo đúng các bước trên.'],
+  img:[['hinh/dvc-trang-chu.png','Bước 1. Trang chủ Cổng Dịch vụ công Quốc gia (vpcp.dichvucong.gov.vn): ô tìm kiếm ở giữa, nút "Đăng nhập" góc phải trên.'],
+   ['hinh/dvc-thu-tuc-lien-thong.png','Bước 3. Trang thủ tục liên thông mã 3.000153, phần "Trình tự thực hiện" ghi rõ 7 bước của Cổng.'],
+   ['hinh/hn-congvieclam-kenh-hces.png','Hà Nội. Cổng thông tin việc làm thành phố thông báo mở kênh chuyên trách hces.vn để nộp báo cáo.'],
+   ['hinh/hn-hces-buoc1-mst.png','Hà Nội, bước 1 trên hces.vn: nhập mã số thuế, hệ thống gửi mã xác minh qua email, không cần mật khẩu.']],
+  lk:[['Mẫu 01/PLI – file Word (Thư viện Pháp luật)','https://cdn.thuvienphapluat.vn/uploads/mst/images/MinhThu/16-5-2026/mau-01-bao-cao-lao-dong_new.docx'],['Mẫu 01/PLI – file Excel (Thư viện Pháp luật)','https://cdn.thuvienphapluat.vn/uploads/mst/images/MinhThu/16-5-2026/excel-mau-so-01-pli-bao-cao-tinh-hinh-su-dung-lao-dong-6-thang-dau-nam-2026.xlsx'],['Hướng dẫn điền Mẫu 01/PLI (Thư viện Pháp luật)','https://thuvienphapluat.vn/ma-so-thue/bai-viet/mau-01-pli-bao-cao-tinh-hinh-su-dung-lao-dong-2026-moi-nhat-416903-224962.html'],['Trang thủ tục liên thông mã 3.000153 (Cổng DVC Quốc gia)','https://vpcp.dichvucong.gov.vn/p/home/dvc-chi-tiet-thu-tuc-nganh-doc.html?ma_thu_tuc=3.000153'],
+   ['Cổng Dịch vụ công Quốc gia (cổng chuyển đổi)','https://vpcp.dichvucong.gov.vn/'],
+   ['Cổng Dịch vụ công Quốc gia (cổng mới)','https://dichvucong.gov.vn/'],
+   ['Hà Nội: hướng dẫn 4 bước nộp trên hces.vn','https://congvieclam.hanoi.gov.vn/tin-tuc/thong-bao-cua-trung-tam/huong-dan-chi-tiet-quy-trinh-nop-bao-cao-tinh-hinh-su-dung/1258'],
+   ['Hà Nội: thông báo kết thúc tiếp nhận kỳ năm 2026','https://congvieclam.hanoi.gov.vn/tin-tuc/thong-bao-cua-trung-tam/thong-bao-ket-thuc-tiep-nhan-bao-cao-tinh-hinh-su-dung-lao/1262'],
+   ['Mẫu 01/PLI bản Word','https://cdn.thuvienphapluat.vn/phap-luat/2022-2/BDHQ/061126/mau-so-01-pli-bao-cao-tinh-hinh-su-dung-lao-dong-cuoi-nam-2026.doc'],
+   ['Mẫu 01/PLI bản Excel','https://cdn.thuvienphapluat.vn/phap-luat/2022-2/BDHQ/061126/mau-so-01-pli-bao-cao-tinh-hinh-su-dung-lao-dong-cuoi-nam-2026.xlsx'],
+   ['Nghị định 145/2020/NĐ-CP (toàn văn)',TVPL+'lao-dong-tien-luong/decree-145-2020-nd-cp-elaboration-of-the-labor-code-on-working-conditions-and-labor-relations-461788.aspx']]},
+ 'r-ctl':{
+  dien:[["Căn cứ","Điều 31 Nghị định 145/2020/NĐ-CP (đã sửa đổi bởi Nghị định 35/2022/NĐ-CP): định kỳ 6 tháng và hằng năm báo cáo tình hình hoạt động cho thuê lại lao động theo Mẫu số 09/PLIII Phụ lục III."],["Thời hạn","Báo cáo 6 tháng gửi trước 20/6, báo cáo năm gửi trước 20/12. Năm 2026 ngày 20/12 rơi vào Chủ nhật nên nộp chậm nhất Thứ Bảy 19/12, tốt nhất trong tuần 14 đến 18/12."],["Nơi nhận","Chủ tịch Ủy ban nhân dân cấp tỉnh, Sở Nội vụ và Ban quản lý khu công nghiệp, khu kinh tế nơi đặt trụ sở chính. Nếu cho thuê lại ở tỉnh khác thì gửi thêm Sở Nội vụ nơi đó."],["Thông tin doanh nghiệp","Ghi tên, mã số thuế, địa chỉ, số và ngày cấp giấy phép hoạt động cho thuê lại lao động, kỳ báo cáo (từ 01/01/2026 đến 31/12/2026)."],["Số liệu lao động cho thuê lại","Tổng số lao động đã cho thuê lại trong kỳ, chia theo nam, nữ, theo công việc thuộc danh mục được phép; số lao động đang cho thuê tại thời điểm cuối kỳ."],["Bên thuê lại","Liệt kê từng bên thuê lại: tên, địa chỉ, số hợp đồng cho thuê lại, thời hạn, số lao động, công việc, mức tiền lương bình quân của lao động thuê lại."],["Tình hình thực hiện","Nêu việc thực hiện hợp đồng, ký quỹ, đóng BHXH cho lao động thuê lại, tai nạn lao động, tranh chấp (nếu có) và kiến nghị. Người đại diện ký, đóng dấu rồi gửi theo kênh Sở Nội vụ hướng dẫn."]],
+  st:['Chốt số liệu cả năm 2026: số lao động cho thuê lại, danh sách bên thuê lại, công việc, thời hạn cho thuê, tiền lương bình quân, tình hình thực hiện hợp đồng, vụ việc phát sinh.',
+   'Lập Mẫu số 09/PLIII Phụ lục III Nghị định 145/2020/NĐ-CP; người đại diện theo pháp luật ký, đóng dấu.',
+   'Gửi Chủ tịch UBND tỉnh và Sở Nội vụ nơi đặt trụ sở trước 20/12/2026 (20/12 là Chủ nhật, nên gửi xong chậm nhất Thứ Bảy 19/12; nộp giấy thì gửi trong tuần làm việc trước đó). Hoạt động ở tỉnh khác thì gửi thêm địa phương đó.',
+   'Kênh nộp: chưa có cổng trực tuyến chung cho báo cáo này. Nộp trực tiếp hoặc bưu chính; nếu Sở có email hoặc link riêng thì làm theo hướng dẫn của Sở.',
+   'Giữ bản đóng dấu đã nhận hoặc biên lai bưu chính.'],
+  lk:[['Nghị định 145/2020/NĐ-CP (Mẫu 09/PLIII nằm ở Phụ lục III)',TVPL+'lao-dong-tien-luong/decree-145-2020-nd-cp-elaboration-of-the-labor-code-on-working-conditions-and-labor-relations-461788.aspx']]},
+ 'r-atvsld':{
+  dien:[["Tên mẫu","Phụ lục II Thông tư 07/2016/TT-BLĐTBXH – Mẫu báo cáo công tác an toàn, vệ sinh lao động của doanh nghiệp."],["Địa phương, doanh nghiệp","Ghi tỉnh, thành phố và tên doanh nghiệp; nếu trực thuộc bộ hoặc cơ quan ngang bộ thì ghi tên cơ quan chủ quản, không thuộc thì bỏ trống. Loại hình ghi đúng loại hình doanh nghiệp (công ty TNHH, công ty cổ phần, doanh nghiệp tư nhân…)."],["Số liệu lao động","Tổng số lao động, lao động nữ, lao động làm nghề nặng nhọc, độc hại, nguy hiểm tại thời điểm cuối năm."],["Tai nạn lao động, bệnh nghề nghiệp","Số vụ, số người bị nạn, số người chết, chi phí; số người mắc bệnh nghề nghiệp trong năm. Số liệu phải khớp với báo cáo tai nạn lao động và báo cáo y tế lao động."],["Huấn luyện, khám sức khỏe, quan trắc","Số người đã huấn luyện ATVSLĐ theo từng nhóm; số người khám sức khỏe định kỳ; kết quả quan trắc môi trường lao động."],["Máy, thiết bị có yêu cầu nghiêm ngặt","Kê số máy, thiết bị, vật tư, chất có yêu cầu nghiêm ngặt về ATVSLĐ theo danh mục ban hành kèm Thông tư 36/2019/TT-BLĐTBXH và số đã kiểm định."],["Đánh giá nguy cơ rủi ro","Ghi thời điểm đánh giá định kỳ nguy cơ rủi ro và kết quả cải thiện điều kiện lao động theo Điều 7 Nghị định 39/2016/NĐ-CP."],["Chi phí ATVSLĐ","Tổng chi phí thực hiện kế hoạch ATVSLĐ trong năm (trang bị phương tiện bảo vệ cá nhân, huấn luyện, khám sức khỏe, quan trắc, bồi dưỡng bằng hiện vật…) lấy từ chứng từ kế toán."],["Nơi nhận, mức phạt","Gửi Sở Nội vụ (sửa dòng “Sở Lao động – Thương binh và Xã hội” trên mẫu). Không báo cáo hoặc báo cáo sai hạn: phạt cá nhân 1–3 triệu đồng, tổ chức gấp đôi (khoản 2 Điều 31 Nghị định 283/2026/NĐ-CP)."]],
+  st:['Tìm công văn hướng dẫn báo cáo ATVSLĐ năm 2026 của Sở Nội vụ tỉnh mình (danh sách 34 tỉnh ở liên kết bên dưới). Hà Nội có Công văn 8933/SNV-VLATLĐ với hạn riêng 05/12/2026, sớm hơn hạn chung, nên kiểm tra ngay nếu chưa nộp.',
+   'Tải Phụ lục II Thông tư 07/2016/TT-BLĐTBXH. Sửa dòng nơi nhận "Sở Lao động – Thương binh và Xã hội" thành "Sở Nội vụ".',
+   'Điền số liệu năm 2026: tổng số lao động, lao động nữ, lao động làm nghề nặng nhọc, độc hại; số vụ, số người bị tai nạn lao động; bệnh nghề nghiệp; huấn luyện ATVSLĐ theo nhóm; khám sức khỏe định kỳ và phân loại; máy, thiết bị có yêu cầu nghiêm ngặt; quan trắc môi trường lao động; chi phí ATVSLĐ.',
+   'Người đại diện ký, đóng dấu; quét thành PDF.',
+   'Nộp theo kênh trong công văn của tỉnh (giấy, email hoặc phần mềm). TP.HCM theo Công văn 31721/SNV-VLATLĐ: nộp trên phần mềm atld-sldtbxh.tphcm.gov.vn, thời gian tiếp nhận từ 21/12/2026 đến trước 10/01/2027; doanh nghiệp có tai nạn lao động còn phải khai trên tnld.vieclam.gov.vn.',
+   'Hạn chung: trước 10/01/2027 (10/01 là Chủ nhật, nên nộp xong trước Thứ Sáu 08/01). Lưu chứng từ.'],
+  lk:[['Phụ lục II Thông tư 07/2016/TT-BLĐTBXH – mẫu báo cáo công tác ATVSLĐ (file Word tải trực tiếp từ trang này)','tai-lieu/MAU-BAO-CAO-CONG-TAC-ANTVSLD-2026.doc'],['TP.HCM: Công văn 31721/SNV-VLATLĐ của Sở Nội vụ về báo cáo định kỳ năm 2026 (ATVSLĐ, bảo hiểm thất nghiệp, dịch vụ việc làm); bản lưu trên trang này','tai-lieu/CV-31721-SNV.pdf'],['Danh sách văn bản hướng dẫn báo cáo ATVSLĐ 2026 của 34 tỉnh, thành (LuatVietnam)','https://luatvietnam.vn/lao-dong-tien-luong/danh-sach-van-ban-huong-dan-bao-cao-an-toan-ve-sinh-lao-dong-2026-cua-34-tinh-thanh-562-116104-article.html'],
+   ['Hà Nội: Công văn 8933/SNV-VLATLĐ năm 2026','https://luatvietnam.vn/lao-dong/cong-van-8933-snv-vlatld-ha-noi-2026-bao-cao-dinh-ky-cong-tac-an-toan-ve-sinh-lao-dong-457390-d2.html'],
+   ['Thông tư 07/2016/TT-BLĐTBXH (file Word, cổng Sở LĐTBXH Kon Tum cũ)','https://sldtbxh.kontum.gov.vn/Uploads/Vanban//TT07_2016_TT_BLDTBXHbanhanh2016_daky.doc'],
+   ['TP.HCM: hướng dẫn từng bước nộp trên phần mềm ATVSLĐ, có ảnh chụp màn hình','bao-cao-atvsld.html#hcm']]},
+ 'r-tnld':{
+  dien:[["Phạm vi số liệu","Cả năm 2026, từ 01/01/2026 đến 31/12/2026; đối chiếu với số đã báo cáo ở kỳ 6 tháng đầu năm cho khớp."],["Phần đầu mẫu","Tên và mã số đơn vị hành chính, đơn vị kinh tế theo danh mục dùng trong báo cáo thống kê; tên ngành, mã ngành theo Hệ thống ngành kinh tế (ghi chú 1, 2, 3 của mẫu)."],["Bảng vụ tai nạn","Ghi mỗi vụ một dòng: số người bị nạn, người chết, bị thương nặng; nguyên nhân chính (chỉ ghi 01 nguyên nhân chính gây tai nạn, ghi chú 4); yếu tố gây chấn thương (tên và mã số theo danh mục, ghi chú 5); nghề nghiệp của người bị nạn (tên và mã số theo danh mục nghề nghiệp, ghi chú 6)."],["Thiệt hại","Số ngày nghỉ, chi phí y tế, tiền bồi thường, trợ cấp đã chi, thiệt hại tài sản (lấy từ chứng từ kế toán và biên bản điều tra)."],["Không có tai nạn","Vẫn nộp báo cáo, các chỉ tiêu ghi 0."],["Nơi nhận","Sở Nội vụ (mẫu in sẵn ghi “Sở Lao động – Thương binh và Xã hội”: sửa thành Sở Nội vụ)."],["Mức phạt","Không báo cáo hoặc báo cáo sai hạn, không đầy đủ, không chính xác về tai nạn lao động: phạt cá nhân 5–10 triệu đồng, tổ chức gấp đôi (khoản 3 Điều 31, Điều 7 Nghị định 283/2026/NĐ-CP)."]],
+  st:['Lấy sổ theo dõi tai nạn lao động và biên bản điều tra các vụ trong năm 2026 (từ 01/01 đến 31/12/2026).',
+   'Lập báo cáo theo Phụ lục XII Nghị định 39/2016/NĐ-CP: số vụ, số người bị nạn, số người chết, bị thương nặng; phân theo nghề nghiệp, loại tai nạn, yếu tố gây chấn thương, nguyên nhân; số ngày nghỉ; thiệt hại và chi phí.',
+   'Không có tai nạn trong năm vẫn phải nộp, ghi rõ "không phát sinh tai nạn lao động".',
+   'Người đại diện ký, đóng dấu, quét PDF.',
+   'Gửi Sở Nội vụ nơi đặt trụ sở chính (trực tiếp, bưu điện, thư điện tử hoặc kênh trực tuyến do Sở hướng dẫn). TP.HCM theo Công văn 31721/SNV-VLATLĐ: nộp trên phần mềm atld-sldtbxh.tphcm.gov.vn từ 21/12/2026 đến trước 10/01/2027; có tai nạn lao động thì khai thêm trên tnld.vieclam.gov.vn.',
+   'Hạn: trước 10/01/2027. Lưu chứng từ gửi.'],
+  lk:[['Phụ lục XII Nghị định 39/2016/NĐ-CP – mẫu báo cáo tai nạn lao động (file Word, Thư viện Pháp luật)','https://cdn.thuvienphapluat.vn/uploads/DanLuat-BanAn/2026/11/BC-PL-XII.doc'],['Hướng dẫn Phụ lục XII và mức phạt (Thư viện Pháp luật)','https://thuvienphapluat.vn/banan/tin-tuc/phu-luc-xii-mau-bao-cao-tinh-hinh-tai-nan-lao-dong-cuoi-nam-2026-theo-nghi-dinh-39-co-dang-ra-sao-55123.html'],['TP.HCM: Công văn 31721/SNV-VLATLĐ của Sở Nội vụ về báo cáo tai nạn lao động và ATVSLĐ năm 2026; bản lưu trên trang này','tai-lieu/CV-31721-SNV.pdf'],['TP.HCM: hướng dẫn từng bước nộp trên phần mềm ATVSLĐ, có ảnh chụp màn hình','bao-cao-atvsld.html#hcm'],
+   ['Nghị định 39/2016/NĐ-CP (Phụ lục XII)','https://caselaw.vn/van-ban-phap-luat/116622-nghi-dinh-39-2016-nd-cp-huong-dan-luat-an-toan-ve-sinh-lao-dong']]},
+ 'r-ytld':{
+  dien:[["Kính gửi","Trạm y tế (hoặc Trung tâm y tế) nơi đặt trụ sở chính; cơ sở thuộc bộ, ngành ghi thêm đơn vị y tế bộ, ngành và gửi thêm 01 bản."],["Đầu mẫu","Đơn vị báo cáo; Số …/BCYT; địa danh, ngày tháng năm; chọn kỳ “Báo cáo năm 2026” (xóa chữ “6 tháng”)."],["I.1–I.4 Thông tin chung","Tên cơ sở theo giấy đăng ký kinh doanh (viết hoa); tích ô trực thuộc tỉnh/thành phố hoặc bộ/ngành; địa chỉ đầy đủ số nhà, đường, xã/phường, tỉnh/thành; điện thoại, email, fax; mặt hàng sản xuất, dịch vụ chính (ví dụ: sản xuất gạch men, may mặc, dịch vụ logistics)."],["I.5 Số người lao động","5.1 Tổng số lao động và trong đó số nữ, tính tại thời điểm báo cáo (31/12/2026). 5.2 Số lao động trực tiếp sản xuất và số nữ. 5.3 Số lao động làm nghề, công việc nặng nhọc, độc hại, nguy hiểm và số nữ (không có thì ghi 0)."],["I.6 Hồ sơ vệ sinh lao động","Tích “Có” nếu đã lập hồ sơ vệ sinh lao động theo Nghị định 39/2016/NĐ-CP, “Không” nếu chưa."],["I.7 Bộ phận y tế","7.1 Người làm công tác y tế: tích Có/Không; nếu có thì điền bảng họ tên, trình độ chuyên môn (bác sĩ, điều dưỡng, y sĩ…), số điện thoại, có hay không chứng chỉ y tế lao động. 7.2 Trạm/phòng y tế/phòng khám/bệnh viện: tích Có/Không, nếu có ghi hình thức tổ chức. 7.3 Thuê hoặc hợp đồng với đơn vị y tế: nếu có ghi tên cơ sở, địa chỉ, điện thoại, nội dung và thời gian cung cấp dịch vụ."],["I.8 Lực lượng sơ cứu","Tổng số người được phân công sơ cứu tại nơi làm việc và trong đó số nữ (ví dụ: 12 người, nữ 4)."],["I.9 Thanh tra, kiểm tra","Nếu trong kỳ có cơ quan chức năng kiểm tra về vệ sinh lao động, chăm sóc sức khỏe, phòng chống bệnh nghề nghiệp thì ghi ngày kiểm tra, đơn vị kiểm tra, nội dung, ghi chú. Không có thì để trống hoặc ghi “Không có”."],["II. Điều kiện lao động","Lấy từ kết quả quan trắc môi trường lao động năm 2026: với mỗi yếu tố (nhiệt độ, độ ẩm, tốc độ gió, bức xạ nhiệt, ánh sáng, bụi, ồn, rung, hơi khí độc, phóng xạ, điện từ trường, yếu tố tiếp xúc nghề nghiệp, tâm sinh lý và ec-gô-nô-mi…) ghi tổng số mẫu, số mẫu không đạt, số lao động tiếp xúc và trong đó số nữ. Riêng bụi chia bụi silic và bụi khác (toàn phần, hô hấp). Yếu tố không quan trắc thì để trống."],["III. Nghỉ ốm, tai nạn lao động, bệnh nghề nghiệp","Lấy từ hồ sơ BHXH, hồ sơ nghỉ ốm, hồ sơ tai nạn lao động; ghi theo từng tháng hoặc quý, tổng cộng cuối bảng. Cột 2 và 14: tỷ lệ % so với tổng số người lao động. Cột 6: tỷ lệ % so với số lao động trực tiếp sản xuất. Cột 10: tỷ lệ % so với số lao động tiếp xúc yếu tố có hại. Cột 4, 8, 12, 16: số ngày nghỉ trung bình = tổng số ngày nghỉ chia tổng số người nghỉ do từng nguyên nhân."],["IV. Bệnh nghề nghiệp được bảo hiểm","Không có người mắc bệnh nghề nghiệp: các cột ghi 0, danh sách bên dưới để trống hoặc ghi “Không phát sinh”. Có phát sinh: bảng 1 tổng hợp theo tên bệnh (người khám phát hiện, được chẩn đoán, được giám định, kết quả giám định dưới 5%, 5–30%, từ 31% trở lên); bảng 2 liệt kê từng người (họ tên, tuổi, nghề khi mắc, tuổi nghề, ngày phát hiện, tên bệnh, tỷ lệ suy giảm khả năng lao động, công việc hiện nay)."],["V. Tình hình bệnh tật và tai nạn lao động","Thống kê theo quý số trường hợp mắc 24 nhóm bệnh thông thường (lao phổi, viêm phế quản, bệnh tim mạch, bệnh mắt, bệnh cơ xương khớp…, nhóm cuối ghi rõ bệnh khác) từ hồ sơ khám sức khỏe định kỳ, hồ sơ bệnh tại phòng y tế, hồ sơ khám chữa bệnh. Hai phần cuối: số ca mắc bệnh nghề nghiệp và số vụ tai nạn lao động (mắc, chết) theo quý."],["VI. Phân loại sức khỏe","Lấy từ kết quả khám sức khỏe định kỳ: số người được khám, phân loại I đến V, chia nam và nữ, kèm tỷ lệ %."],["VII. Công tác huấn luyện","Số người đã huấn luyện (tổng số và số nữ) về sơ cấp cứu, an toàn lao động, lực lượng sơ cứu và nội dung khác (ghi cụ thể)."],["VIII. Kinh phí","Lấy từ chứng từ kế toán, ghi số tiền theo từng khoản: khám sức khỏe định kỳ, khám phát hiện bệnh nghề nghiệp, khám định kỳ bệnh nghề nghiệp, huấn luyện ATVSLĐ, huấn luyện sơ cấp cứu, quan trắc môi trường lao động, bồi thường tai nạn lao động, bồi thường bệnh nghề nghiệp, điều trị bệnh thông thường tại cơ sở, chi phí khác; ghi tổng cộng."],["IX–X Kiến nghị, ký tên","Nêu kiến nghị và kế hoạch dự kiến cho kỳ tới (không có thì ghi “Không”). Thủ trưởng đơn vị ký, ghi rõ họ tên, đóng dấu; ghi họ tên, chức danh người báo cáo."]],
+  st:['Hỏi trạm y tế phường, xã hoặc trung tâm kiểm soát bệnh tật (CDC) tỉnh nơi đặt trụ sở về kênh nhận báo cáo năm 2026 (giấy, email hay biểu mẫu trực tuyến).',
+   'Lập báo cáo theo Phụ lục 8 Thông tư 19/2016/TT-BYT: tình hình lao động; kết quả khám sức khỏe định kỳ và phân loại; bệnh nghề nghiệp; quan trắc môi trường lao động; tổ chức sơ cứu, cấp cứu.',
+   'Đối chiếu số liệu với hồ sơ khám sức khỏe định kỳ, kết quả quan trắc và báo cáo tai nạn lao động để các báo cáo khớp nhau.',
+   'Người đại diện ký, đóng dấu, quét PDF.',
+   'Nếu trạm y tế phường, xã gửi file Excel tổng hợp: ở Phần II mục 1 "Phân loại cơ sở lao động theo ngành nghề và quy mô", chọn đúng 1 dòng là ngành nghề kinh doanh chính trong danh sách 23 ngành nghề (1 Nông nghiệp; 2 Lâm nghiệp; 3 Thủy sản; 4 Khai thác mỏ; 5 Công nghiệp chế biến, chế tạo; 6 Sản xuất và phân phối năng lượng; 7 Cung cấp nước, xử lý rác, nước thải; 8 Xây dựng; 9 Thương nghiệp, dịch vụ sửa chữa; 10 Vận tải, kho bãi; 11 Khách sạn, nhà hàng; 12 Thông tin, truyền thông; 13 Tài chính, tín dụng, bảo hiểm; 14 Kinh doanh bất động sản; 15 Hoạt động chuyên môn, khoa học công nghệ; 16 Hành chính và dịch vụ hỗ trợ; 17 Quản lý nhà nước, an ninh quốc phòng; 18 Giáo dục và đào tạo; 19 Y tế và cứu trợ xã hội; 20 Văn hóa xã hội; 21 Dịch vụ khác; 22 Làm thuê tại hộ gia đình; 23 Tổ chức, cơ quan quốc tế), ghi Số cơ sở = 1 và số lao động vào cột quy mô phù hợp (dưới 50 lao động là "Cỡ nhỏ dưới 50"); mục 2 chỉ điền nếu có yếu tố có hại, nguy hiểm.',
+   'Có người làm công tác y tế thì điền thêm biểu thông tin cán bộ làm y tế; có người mắc bệnh nghề nghiệp thì điền thêm biểu người mắc bệnh nghề nghiệp. Nhập xong kiểm tra dòng "Kiểm tra số liệu tự động" không còn cảnh báo.',
+   'TP.HCM: kỳ 6 tháng năm 2026 nộp qua biểu mẫu trực tuyến theo Công văn 2807/TTKSBT (gửi về 168 trạm y tế). Hà Nội: theo Công văn 1431/KSBT-BNN. Kỳ năm chờ CDC công bố kênh, nếu chưa có thì gửi giấy hoặc email cho trạm y tế.',
+   'Hạn: trước 10/01/2027. Lưu chứng từ.'],
+  lk:[['Mẫu 08 – Phụ lục 8 Thông tư 19/2016/TT-BYT (file Word tải trực tiếp từ trang này)','tai-lieu/pl8.doc'],['Mẫu 08 – bản gốc trên Thư viện Pháp luật','https://cdn.thuvienphapluat.vn/uploads/DanLuat-BanAn/2026/6/pl8.doc'],['Hướng dẫn nộp báo cáo y tế lao động cuối năm 2026 (Thư viện Pháp luật)','https://thuvienphapluat.vn/banan/tin-tuc/huong-dan-nop-bao-cao-y-te-lao-dong-cuoi-nam-2026-chi-tiet-cho-doanh-nghiep-54980.html'],['Hạn nộp báo cáo y tế lao động năm 2026 (LuatVietnam)','https://luatvietnam.vn/lao-dong-tien-luong/han-nop-bao-cao-y-te-lao-dong-nam-2026-la-khi-nao-562-116727-article.html'],
+   ['Thông tư 19/2016/TT-BYT (file Word, cổng Bệnh viện PHCN Huế)','https://bvphcn.thuathienhue.gov.vn/UploadFiles/TinTuc/2016/9/26/19_2016_ttbyt_322881.docx']]},
+ 'r-bhtn':{
+  st:['Đăng nhập phần mềm kê khai BHXH điện tử (I-VAN) hoặc Cổng giao dịch điện tử BHXH Việt Nam; lấy số lao động tham gia BHTN đầu năm, cuối năm và quỹ lương đóng BHTN cả năm 2026.',
+   'Đối chiếu với thông báo kết quả đóng BHXH, BHYT, BHTN (Mẫu C12-TS) hằng tháng của cơ quan BHXH; xử lý chênh lệch trước khi báo cáo.',
+   'Tải file Word mẫu báo cáo tình hình tham gia bảo hiểm thất nghiệp ở mục liên kết bên dưới và điền 4 phần: (I) số người giao kết hợp đồng lao động theo 3 loại thời hạn; (II) số người tham gia BHTN theo 3 loại thời hạn; (III) số tiền đóng BHTN (đồng); (IV) đánh giá, kiến nghị. Mục "hợp đồng làm việc" của đơn vị sự nghiệp, doanh nghiệp ghi 0.',
+   'Người đại diện ký, đóng dấu, quét PDF.',
+   'Gửi Sở Nội vụ nơi đặt trụ sở theo kênh Sở hướng dẫn; hỏi trước nếu tỉnh có biểu mẫu hoặc link riêng.',
+   'Hạn: trước 15/01/2027 (chậm nhất Thứ Năm 14/01). Lưu chứng từ.'],
+  img:[['hinh/bhxh-giao-dich-dien-tu.png','Bước 1. Cổng giao dịch điện tử BHXH Việt Nam (dichvucong.baohiemxahoi.gov.vn): đăng nhập, dùng mục "Tra cứu hồ sơ" để lấy số liệu đóng.']],
+  lk:[['Mẫu báo cáo tình hình tham gia bảo hiểm thất nghiệp năm (file Word tải trực tiếp từ trang này)','tai-lieu/tt-33-2026.doc'],['TP.HCM: Công văn 31721/SNV-VLATLĐ, mục báo cáo bảo hiểm thất nghiệp (hạn 15/01/2027); bản lưu trên trang này','tai-lieu/CV-31721-SNV.pdf'],['Cổng giao dịch điện tử BHXH Việt Nam','https://dichvucong.baohiemxahoi.gov.vn/'],
+   ['Nghị định 374/2025/NĐ-CP (file Word, vbpl.vn)','https://vbpl.vn/TW/Lists/vbpq/Attachments/186281/374_2025_ND-CP_688344.doc']]},
+ 'r-bd50':{
+  dien:[["Căn cứ","Khoản 10 Điều 32 Nghị định 374/2025/NĐ-CP: người sử dụng lao động thông báo khi số lao động tăng hoặc giảm từ 50 người trở lên. Biểu mẫu là Mẫu số 33 ban hành kèm Nghị định này."],["Khi nào phải lập","Khi số lao động tăng hoặc giảm đạt từ 50 người. Cuối năm hay gặp khi hết hợp đồng hàng loạt, cắt giảm theo mùa vụ hoặc tuyển bổ sung số lượng lớn. Nên đối chiếu số liệu với danh sách đang tham gia BHXH trước khi lập."],["Thông tin đơn vị","Ghi tên doanh nghiệp, mã số thuế, địa chỉ trụ sở, người đại diện theo pháp luật đúng như trên Giấy chứng nhận đăng ký doanh nghiệp."],["Số lao động","Ghi số lao động đầu kỳ, số tăng, số giảm và số cuối kỳ. Số cuối kỳ phải bằng đầu kỳ cộng tăng trừ giảm; số liệu nên khớp báo cáo BHXH cùng thời điểm."],["Lý do biến động","Ghi ngắn gọn từng nhóm lý do: hết hạn hợp đồng, chấm dứt hợp đồng, nghỉ việc theo nguyện vọng, cắt giảm do thay đổi cơ cấu hoặc công nghệ, tuyển mới. Có danh sách chi tiết thì đính kèm file Excel."],["Ký và gửi","Người đại diện theo pháp luật ký, đóng dấu. Quét PDF kèm file Excel danh sách và gửi Trung tâm Dịch vụ việc làm nơi đặt trụ sở theo kênh của địa phương (TP.HCM theo Công văn 19819/SNV-TTDVVL, có file lưu ở phần liên kết). Lưu chứng từ gửi."],["Mức phạt","Không thông báo biến động lao động: phạt 2 đến 4 triệu đồng đối với cá nhân, tổ chức bị phạt gấp đôi (khoản 5 Điều 48 và Điều 7 Nghị định 283/2026/NĐ-CP)."]],
+  st:['Theo dõi số lao động tăng, giảm. Mọi biến động phải thông báo cho Trung tâm Dịch vụ việc làm (khoản 6 Điều 32 Nghị định 374/2025/NĐ-CP); khi tăng hoặc giảm từ 50 người trở lên thì lập thêm Mẫu số 33 (khoản 10).',
+   'Lập Mẫu số 33 và file Excel danh sách lao động biến động; người đại diện ký, đóng dấu, quét PDF.',
+   'TP.HCM: mở biểu mẫu "Thông báo biến động lao động" của Trung tâm Dịch vụ việc làm TP.HCM theo Công văn 19819/SNV-TTDVVL (liên kết bên dưới), điền tên doanh nghiệp, mã số thuế, số lao động tăng, giảm, đính kèm file.',
+   'Tỉnh khác: gửi Trung tâm Dịch vụ việc làm của tỉnh theo kênh tỉnh hướng dẫn (xem bảng tra 34 tỉnh ở mục "Hướng dẫn từng bước và tra cứu công văn theo tỉnh").',
+   'Lưu email xác nhận hoặc ảnh chụp màn hình đã gửi.'],
+  img:[['hinh/hcm-form-bien-dong.jpg','TP.HCM. Biểu mẫu trực tuyến "Thông báo biến động lao động" của Trung tâm Dịch vụ việc làm TP.HCM.']],
+  lk:[['TP.HCM: biểu mẫu thông báo biến động lao động','https://byvn.net/9Oq8'],
+   ['TP.HCM: Công văn 19819/SNV-TTDVVL (bản lưu trên trang này)','tai-lieu/Cong_van_19819_SNV_TTDVVL_TPHCM.pdf'],
+   ['Mẫu 33 thông báo biến động lao động (PDF, Thư viện Pháp luật)','https://cdn.thuvienphapluat.vn/uploads/Hoidapphapluat/2026/LNMK/6/THB%C4%90.pdf'],
+   ['Nghị định 374/2025/NĐ-CP (file Word, vbpl.vn)','https://vbpl.vn/TW/Lists/vbpq/Attachments/186281/374_2025_ND-CP_688344.doc']]},
+ 'r-tet':{
+  st:['Theo dõi công văn của Sở Nội vụ tỉnh về khảo sát tiền lương năm 2026 và thưởng Tết 2027 (thường ban hành trong tháng 12).',
+   'Lấy số liệu từ bảng lương cả năm: tiền lương bình quân, cao nhất, thấp nhất; kế hoạch thưởng Tết Dương lịch và Tết Nguyên đán 2027 đã duyệt.',
+   'Nộp theo link biểu mẫu trực tuyến trong công văn; chụp màn hình xác nhận đã gửi.',
+   'Không thấy công văn của tỉnh thì gọi Sở Nội vụ hỏi trước, tránh nộp nhầm biểu mẫu của năm cũ.']},
+ 'r-tncn':{
+  dien:[["Căn cứ","Luật Quản lý thuế, Nghị định 126/2020/NĐ-CP; biểu mẫu theo Thông tư 80/2021/TT-BTC (Mẫu 05/QTT-TNCN đã được Thông tư 40/2025/TT-BTC sửa đổi từ 01/7/2025). Kỳ tính thuế 2026 áp dụng Luật Thuế thu nhập cá nhân số 109/2025/QH15 từ 01/01/2026."],["Hồ sơ doanh nghiệp nộp","Tờ khai 05/QTT-TNCN cùng phụ lục 05-1/BK-QTT-TNCN (cá nhân tính thuế lũy tiến từng phần), 05-2/BK-QTT-TNCN (thuế suất toàn phần) và 05-3/BK-QTT-TNCN (người phụ thuộc giảm trừ gia cảnh)."],["Thời hạn","Chậm nhất ngày thứ 90 kể từ ngày kết thúc năm dương lịch, tức 31/3/2027 (Thứ Tư) đối với quyết toán năm 2026."],["Chỉ tiêu chung của tờ khai","Kỳ tính thuế ghi năm 2026; lần đầu hoặc bổ sung lần thứ mấy; tên, mã số thuế, địa chỉ của đơn vị trả thu nhập. Số liệu tổng hợp phải khớp tổng các dòng ở phụ lục."],["Phụ lục 05-1/BK-QTT-TNCN","Mỗi người một dòng: họ tên, mã số thuế, số CMND hoặc CCCD, tổng thu nhập chịu thuế, khoản giảm trừ (bản thân, người phụ thuộc, bảo hiểm bắt buộc), thu nhập tính thuế, thuế đã khấu trừ. Cột ủy quyền ghi rõ cá nhân đã ủy quyền cho đơn vị quyết toán thay."],["Người lao động tự quyết toán","Cá nhân không ủy quyền (ví dụ có thêm nguồn thu nhập khác) tự nộp tờ khai 02/QTT-TNCN. Cá nhân ủy quyền thì ký Mẫu 08/UQ-QTT-TNCN gửi đơn vị, đơn vị lưu giấy ủy quyền."],["Cách nộp","Nộp qua eTax của Cục Thuế, ký số, hoặc ứng dụng thuế điện tử; giữ thông báo tiếp nhận hồ sơ. Khi lập cần đối chiếu bảng lương, chứng từ khấu trừ và dữ liệu BHXH cả năm."]],
+  st:['Tháng 01/2027: gửi người lao động mẫu giấy ủy quyền quyết toán thuế TNCN (Mẫu 08/UQ-QTT-TNCN theo Thông tư 80/2021/TT-BTC), nhận lại bản ký của người đủ điều kiện ủy quyền.',
+   'Rà soát mã số thuế cá nhân và đăng ký người phụ thuộc; bổ sung trước khi lập tờ khai.',
+   'Chốt bảng lương, thưởng năm 2026 và số thuế đã khấu trừ; kế toán lập tờ khai 05/QTT-TNCN và các phụ lục trên phần mềm HTKK.',
+   'Đăng nhập Thuế điện tử (thuedientu.gdt.gov.vn), chọn "Doanh nghiệp", đăng nhập bằng mã số thuế và chữ ký số; vào mục khai thuế, tải tệp tờ khai, ký số và nộp.',
+   'Hạn nộp chậm nhất 31/03/2027. Lưu thông báo chấp nhận tờ khai của cơ quan thuế.'],
+  img:[['hinh/thue-etax-dang-nhap.png','Bước 4. Trang Thuế điện tử (eTax): khung "Đăng nhập hệ thống" bên phải, chọn "Doanh nghiệp".']],
+  lk:[['Thuế điện tử (eTax) cho doanh nghiệp','https://thuedientu.gdt.gov.vn/'],
+   ['Trọn bộ hồ sơ quyết toán TNCN và cách điền (Luật Việt Nam)','https://luatvietnam.vn/thue-phi-le-phi/ho-so-quyet-toan-thue-tncn-565-97107-article.html'],
+   ['Mẫu 08/UQ-QTT-TNCN giấy ủy quyền (Word, Thư viện Pháp luật)',CDN+'uploads/nhadat/2026/NTTU/12032026/giay-uy-quyen-08-pdf.doc'],
+   ['Mẫu 08/UQ-QTT-TNCN giấy ủy quyền (PDF, Thư viện Pháp luật)',CDN+'uploads/nhadat/2026/NTTU/12032026/giay-uy-quyen-02-pdf.pdf'],
+   ['Thư viện Pháp luật: Mẫu 05/QTT-TNCN và mã thủ tục','https://thuvienphapluat.vn/hoi-dap-phap-luat/ma-thu-tuc-hanh-chinh-nop-to-khai-thue-tncn-nam-2026-la-gi-138084819.html']]}
+};
+R.forEach(r=>{const g=GUIDE[r.id];if(g)Object.assign(r,g);});
+function imgs(r){return r.img&&r.img.length?`<h4 style="margin:12px 0 4px">Ảnh chụp từng bước</h4><div class="shots">${r.img.map(([s,c])=>`<figure class="shot" style="margin:0"><a href="${s}" target="_blank" rel="noopener"><img src="${s}" alt="${esc(c)}" loading="lazy" style="width:100%;display:block;border-bottom:1px solid var(--line)"></a><figcaption class="cap">${esc(c)}</figcaption></figure>`).join('')}</div>`:'';}
+function dienH(r){return r.dien&&r.dien.length?`<h4 style="margin:14px 0 4px">Cách điền chi tiết</h4><dl class="kv">${r.dien.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>`:'';}
+function links(r){return r.lk&&r.lk.length?`<h4 style="margin:12px 0 4px">Liên kết, biểu mẫu, văn bản</h4><ul>${r.lk.map(([t,u])=>`<li><a href="${u}"${/^https?:/.test(u)?' target="_blank" rel="noopener noreferrer"':''}>${esc(t)}</a></li>`).join('')}</ul>`:'';}
+function renderR(){$('#reps').innerHTML=R.map(r=>`<details class="rp" id="${r.id}" data-k="${r.k}"><summary><span class="ico${r.k==='ld'?'':' o'}">${r.ic}</span><span><h3>${esc(r.t)}</h3><span class="meta">${esc(r.h)}</span></span><span class="bdg ${/QUA HẠN/.test(r.h)?'past':'mid'}">Xem</span></summary><div class="body">
+<dl class="kv"><dt>Ai phải nộp</dt><dd>${esc(r.who)}</dd><dt>Căn cứ, hạn</dt><dd>${esc(r.cc)}</dd><dt>Mẫu, nội dung</dt><dd>${esc(r.mau)}</dd><dt>Nơi nhận</dt><dd>${esc(r.noi)}</dd></dl>
+<h4 style="margin:0 0 4px">Cách nộp</h4><ol class="steps">${r.st.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${dienH(r)}${imgs(r)}${links(r)}
+<div class="cols"><div class="box p"><h4>Chuẩn bị</h4><ul>${r.pre.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div><div class="box e"><h4>Lỗi hay gặp</h4><ul>${r.err.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div></div>
+${r.note?`<div class="note">${esc(r.note)}</div>`:''}</div></details>`).join('')}
+
+/* ---------- Ai phải nộp ---------- */
+function applyWho(){const on=[...document.querySelectorAll('#who input:checked')].map(i=>i.value);ST.set('who',on);
+ const show=k=>!on.length||on.includes(k);
+ document.querySelectorAll('.rp,#tl li').forEach(e=>e.classList.toggle('dim',!show(e.dataset.k)));
+ $('#pccc').style.opacity=show('pccc')?1:.45;}
+$('#who').addEventListener('change',applyWho);
+
+/* ---------- Soạn PC04 ---------- */
+const TX={
+ t1:()=>'Người đứng đầu cơ sở đã chỉ đạo và tổ chức thực hiện công tác PCCC và CNCH theo khoản 3 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ: ban hành nội quy PCCC, phân công người phụ trách và lực lượng PCCC cơ sở; tổ chức phổ biến nội quy, quy định an toàn về sử dụng điện, nguồn lửa, nguồn nhiệt đến người lao động; thường xuyên kiểm tra, đôn đốc việc chấp hành tại nơi làm việc.',
+ t2:n=>`Trong kỳ báo cáo, cơ sở đã tổ chức ${n||'…'} lần tự kiểm tra định kỳ về PCCC (biên bản theo Mẫu PC02). Nội dung kiểm tra gồm hệ thống điện, phương tiện chữa cháy, lối thoát nạn, đèn và biển chỉ dẫn, nội quy, tiêu lệnh PCCC và việc chấp hành của người lao động. Kết quả: phương tiện chữa cháy được bố trí đúng vị trí, lối thoát nạn thông thoáng; các tồn tại phát hiện được ghi nhận và giao người, thời hạn xử lý.`,
+ t3:()=>'Cơ sở được trang bị bình chữa cháy xách tay, [hệ thống báo cháy, hệ thống chữa cháy, đèn chiếu sáng sự cố, đèn chỉ dẫn thoát nạn – ghi đúng loại có tại cơ sở]. Phương tiện được kiểm tra, bảo quản, bảo dưỡng theo quy định và ghi sổ theo dõi; bình chữa cháy được nạp lại, thay thế khi đến hạn hoặc không bảo đảm yêu cầu kỹ thuật.',
+ t4:{co:'Cơ sở thuộc diện phải mua bảo hiểm cháy, nổ bắt buộc; đã mua bảo hiểm theo quy định, hợp đồng bảo hiểm số … còn hiệu lực đến ngày …/…/….',ko:'Cơ sở không thuộc đối tượng phải mua bảo hiểm cháy, nổ bắt buộc theo quy định hiện hành.'},
+ t5:{co:'Qua tự kiểm tra, cơ sở phát hiện: [nêu cụ thể, ví dụ một số bình chữa cháy quá hạn nạp, hàng hóa lấn chiếm lối thoát nạn]. Cơ sở đã lập danh sách, bố trí kinh phí và khắc phục xong ngày …/…/2026. Nội dung chưa khắc phục xong, cơ sở cam kết hoàn thành trước ngày …/…/2027.',ko:'Qua tự kiểm tra và rà soát trong kỳ báo cáo, cơ sở chưa phát hiện sơ hở, thiếu sót, vi phạm về PCCC và CNCH cần khắc phục.'},
+ t6:{ko:'Trong kỳ báo cáo, cơ sở không phát sinh yêu cầu, kiến nghị của cơ quan có thẩm quyền về công tác PCCC và CNCH.',xong:'Trong kỳ, cơ quan có thẩm quyền kiến nghị cơ sở [nêu nội dung, ví dụ bổ sung phương tiện chữa cháy, sắp xếp lại hàng hóa tại lối thoát nạn]. Đến thời điểm báo cáo, cơ sở đã hoàn thành toàn bộ các nội dung trên.',dang:'Cơ sở đã triển khai các yêu cầu, kiến nghị của cơ quan có thẩm quyền về [nêu nội dung]. Đã hoàn thành: [nêu]. Một số hạng mục cần thêm thời gian sửa chữa, hoàn thiện; cơ sở cam kết hoàn thành trước ngày …/…/2027.'},
+ t7:{ko:'Không có.',co:'Đề nghị cơ quan quản lý tiếp tục hướng dẫn cơ sở thực hiện các quy định mới về PCCC và CNCH; hỗ trợ giải đáp vướng mắc về [trang bị, bảo dưỡng phương tiện chữa cháy / hồ sơ, thủ tục PCCC].'}
+};
+const G=['g_ten','g_cq','g_so','g_dd','g_ng','g_kg','g_lan','g_ky','t1','t2','t3','t4','t5','t6','t7'];
+const rv=n=>(document.querySelector(`input[name="${n}"]:checked`)||{}).value;
+function fillDefault(force){const S=ST.get('pc04',{});
+ G.forEach(id=>{const e=$('#'+id);if(S[id]!==undefined&&!force)e.value=S[id]});
+ ['bh','ts','kn','dx'].forEach(n=>{if(S['r_'+n]&&!force){const i=document.querySelector(`input[name="${n}"][value="${S['r_'+n]}"]`);if(i)i.checked=true}});
+ if(force||!S.t1)$('#t1').value=TX.t1();if(force||!S.t2)$('#t2').value=TX.t2($('#g_lan').value);if(force||!S.t3)$('#t3').value=TX.t3();
+ if(force||!S.t4)$('#t4').value=TX.t4[rv('bh')];if(force||!S.t5)$('#t5').value=TX.t5[rv('ts')];if(force||!S.t6)$('#t6').value=TX.t6[rv('kn')];if(force||!S.t7)$('#t7').value=TX.t7[rv('dx')];
+ if(!$('#g_ng').value){const t=new Date();$('#g_ng').value=t.toISOString().slice(0,10)}}
+document.querySelectorAll('#genf .opts').forEach(o=>o.addEventListener('change',e=>{const k=o.dataset.k,v=e.target.value,map={bh:['t4',TX.t4],ts:['t5',TX.t5],kn:['t6',TX.t6],dx:['t7',TX.t7]}[k];$('#'+map[0]).value=map[1][v];save();prev()}));
+$('#g_lan').addEventListener('input',()=>{$('#t2').value=TX.t2($('#g_lan').value)});
+function save(){const S={};G.forEach(id=>S[id]=$('#'+id).value);['bh','ts','kn','dx'].forEach(n=>S['r_'+n]=rv(n));ST.set('pc04',S)}
+const V=id=>esc($('#'+id).value.trim());
+const para=s=>esc(s).split(/\n+/).filter(Boolean).map(x=>`<p>${x}</p>`).join('');
+function docHTML(){const d=$('#g_ng').value?new Date($('#g_ng').value):null;const ten=V('g_ten')||'................(1)................';
+ const ngay=d?`${V('g_dd')||'…'}, ngày ${String(d.getDate()).padStart(2,'0')} tháng ${String(d.getMonth()+1).padStart(2,'0')} năm ${d.getFullYear()}`:'…, ngày …… tháng …… năm ……';
+ return `<div style="text-align:right;font-weight:700;font-size:13px">Mẫu số PC04</div><div class="hd"><div>${V('g_cq')?`<span>${V('g_cq').toUpperCase()}</span>`:''}<b>${ten.toUpperCase()}</b><span>_______</span><br>Số: ${V('g_so')||'……/………'}</div><div><b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b><b>Độc lập - Tự do - Hạnh phúc</b><span>_______________________</span><br><i>${ngay}</i></div></div>
+<h4>BÁO CÁO</h4><div class="sub">Kết quả thực hiện công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ</div>
+<p style="text-align:center">Kính gửi: ${V('g_kg')||'...............(2)......................'}</p>
+<p>${ten} báo cáo kết quả thực hiện công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở như sau:</p>
+<p><b>1. Kết quả thực hiện:</b></p><p><i>a) Trách nhiệm của người đứng đầu cơ sở:</i></p>${para($('#t1').value)}<p><i>b) Nội dung và kết quả tự kiểm tra định kỳ:</i></p>${para($('#t2').value)}<p><i>c) Bảo quản, bảo dưỡng phương tiện PCCC, CNCH:</i></p>${para($('#t3').value)}<p><i>d) Bảo hiểm cháy, nổ bắt buộc:</i></p>${para($('#t4').value)}<p><i>đ) Sơ hở, thiếu sót, vi phạm và thời hạn khắc phục:</i></p>${para($('#t5').value)}
+<p><b>2. Kết quả thực hiện các yêu cầu, kiến nghị của cơ quan có thẩm quyền (nếu có):</b></p>${para($('#t6').value)}
+<p><b>3. Đề xuất đối với cơ quan quản lý (nếu có):</b></p>${para($('#t7').value)}
+<div class="sig"><div><b><i>Nơi nhận:</i></b><br>- Như trên;<br>- Lưu: VT.</div><div><b>ĐẠI DIỆN CƠ SỞ</b><br><i>(Ký, ghi rõ họ tên, đóng dấu)</i><br><br><br><br><b>${V('g_ky')}</b></div></div>`}
+function prev(){$('#paper').innerHTML=docHTML()}
+$('#genf').addEventListener('input',()=>{save();prev()});
+$('#bPdf').onclick=()=>{prev();window.print()};
+$('#bReset').onclick=()=>{ST.set('pc04',{});G.forEach(id=>{if(id!=='g_lan')$('#'+id).value=''});$('#g_lan').value=2;fillDefault(true);save();prev();toast('Đã làm lại')};
+$('#bCopy').onclick=()=>{const t=$('#paper').innerText;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Đã sao chép')).catch(()=>toast('Trình duyệt chặn sao chép – bôi đen bản xem trước để sao chép'))};
+$('#bWord').onclick=()=>{const css='body{font-family:"Times New Roman";font-size:13pt;line-height:1.4}.hd{width:100%}table{width:100%}td{vertical-align:top;text-align:center;font-size:12pt}h4{text-align:center;margin:14pt 0 0}.sub{text-align:center;font-weight:bold}p{margin:4pt 0;text-align:justify}';
+ const box=document.createElement('div');box.innerHTML=docHTML();const hd=box.querySelector('.hd');const cells=[...hd.children].map(c=>`<td>${c.innerHTML.replace(/<b>/g,'<b style="display:block">')}</td>`).join('');hd.outerHTML=`<table class="hd"><tr>${cells}</tr></table>`;const sg=box.querySelector('.sig');sg.outerHTML=`<table><tr>${[...sg.children].map((c,i)=>`<td style="text-align:${i?'center':'left'}">${c.innerHTML}</td>`).join('')}</tr></table>`;
+ const html=`<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><style>@page{size:21cm 29.7cm;margin:2cm 2cm 2cm 3cm}${css}</style></head><body>${box.innerHTML}</body></html>`;
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+html],{type:'application/msword'}));a.download='Bao_cao_PCCC_PC04.doc';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);toast('Đã tải file Word')};
+
+/* ---------- Checklist ---------- */
+const CK=['Kiểm tra đã nộp Mẫu 01/PLI kỳ cuối năm; chưa nộp thì nộp ngay','Xác định cơ sở có thuộc diện PCCC; lấy mã tài khoản CSDL PCCC từ cán bộ Công an quản lý địa bàn','Tổng hợp PC02, sổ phương tiện, bảo hiểm cháy nổ; lập PC04, ký, scan PDF','Nộp PC04 trên hệ thống: Lưu và Gửi phiếu trước 14/12/2026; chụp màn hình xác nhận','(Nếu có giấy phép) Nộp Mẫu 09/PLIII cho thuê lại lao động trước 19/12','Tìm công văn tiền lương, thưởng Tết và công văn báo cáo ATVSLĐ của Sở Nội vụ tỉnh mình','Chốt phương án nghỉ Tết, thông báo cho người lao động trước 30 ngày','Cập nhật lương tối thiểu 2027: lương hợp đồng, mức đóng BHXH, thang bảng lương','Lập báo cáo ATVSLĐ (Phụ lục II TT 07/2016), tai nạn lao động (Phụ lục XII NĐ 39/2016), y tế lao động (Phụ lục 8 TT 19/2016) – nộp trước 10/01/2027','Lập báo cáo tình hình tham gia BHTN năm 2026 gửi Sở Nội vụ trước 15/01/2027','Đóng BHXH, kinh phí công đoàn tháng 11 (trước 31/12) và tháng 12 (trước cuối tháng 01)','Thu giấy ủy quyền quyết toán thuế TNCN 2026, rà soát người phụ thuộc','Lập kế hoạch ATVSLĐ, PCCC, khám sức khỏe, huấn luyện năm 2027','Lưu toàn bộ chứng từ đã nộp vào hồ sơ'];
+function renderCK(){const S=ST.get('ck',[]);$('#chk').innerHTML=CK.map((c,i)=>`<li><label><input type="checkbox" data-i="${i}"${S.includes(i)?' checked':''}><span>${esc(c)}</span></label></li>`).join('')}
+$('#chk').addEventListener('change',()=>ST.set('ck',[...document.querySelectorAll('#chk input:checked')].map(i=>+i.dataset.i)));
+$('#chkReset').onclick=()=>{ST.set('ck',[]);renderCK()};
+
+renderTL();renderR();renderCK();
+(()=>{const w=ST.get('who',null);if(w)document.querySelectorAll('#who input').forEach(i=>i.checked=w.includes(i.value));applyWho()})();
+fillDefault(false);prev();
+if(location.hash){const e=document.querySelector(location.hash);if(e&&e.tagName==='DETAILS')e.open=true}
+document.querySelectorAll('a[href^="#r-"]').forEach(a=>a.addEventListener('click',()=>{const e=document.querySelector(a.getAttribute('href'));if(e)e.open=true}));
+</script>
+</body>
+</html>
